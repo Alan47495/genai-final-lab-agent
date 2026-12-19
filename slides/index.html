@@ -51,7 +51,7 @@ code { background: #CFE8E3; padding: 0 4px; border-radius: 4px }
 <h2>會規劃、會計算、會查守則、會自我檢查的實驗室 AI 助理</h2>
 <div class="links">
 <p>🎬 <b>Demo 影片（3 分鐘）</b>：<a href="（請填入 YouTube 連結）">（請填入 YouTube 連結）</a></p>
-<p>📓 <b>Colab</b>：<a href="（請填入 Colab 共用連結）">（請填入 Colab 共用連結）</a></p>
+<p>📓 <b>Colab</b>：<a href="https://colab.research.google.com/drive/1K8bVxi3ihlxADEdgAIRt-EeO8MKkyWHd?usp=sharing">https://colab.research.google.com/drive/1K8bVxi3ihlxADEdgAIRt-EeO8MKkyWHd?usp=sharing</a></p>
 <p>💻 <b>GitHub</b>：<a href="https://github.com/Alan47495/genai-final-lab-agent">https://github.com/Alan47495/genai-final-lab-agent</a></p>
 </div>
 <p class="who">中興大學 生命科學系 3 年級　4113052132　蔡宸維</p>
@@ -142,7 +142,7 @@ code { background: #CFE8E3; padding: 0 4px; border-radius: 4px }
 <div class="card"><b>④ 廢液處理</b>：照化學品表的廢液分類</div>
 <div class="card"><b>⑤ 檢查清單 ＋ ⚠️ 待確認</b>：Planner 不確定的事（例如每管菌液體積）列給使用者確認</div>
 </div></div></section><section><h3>四、專案最終成果：其他三個分頁</h3>
-<div class="three"><figure><img src="img/shot_calc.png" style="max-height:420px"><figcaption>🧮 快速計算：不經 LLM，直接用工具</figcaption></figure><figure><div class="todo" style="max-height:420px">📷 截圖待補：shot_safety.png<br><small>🧯 安全問答：只根據守則條文、附引用；緊急狀況先顯示 119</small></div></figure><figure><div class="todo" style="max-height:420px">📷 截圖待補：shot_debug.png<br><small>🔍 實驗除錯：資訊不足先追問 control</small></div></figure></div>
+<div class="three"><figure><img src="img/shot_calc.png" style="max-height:420px"><figcaption>🧮 快速計算：不經 LLM，直接用工具</figcaption></figure><figure><img src="img/shot_safety.png" style="max-height:420px"><figcaption>🧯 安全問答：只根據守則條文、附引用；緊急狀況先顯示 119</figcaption></figure><figure><img src="img/shot_debug.png" style="max-height:420px"><figcaption>🔍 實驗除錯：資訊不足先追問 control（此圖用 gpt-oss-20b，當天 120b 額度用完）</figcaption></figure></div>
 </section><section><h3>專案成果評估①：計算正確率（20 題配方題）</h3>
 <div class="cols"><div>
 <table class="big"><tr><th>模型</th><th>純 LLM 直接回答</th><th>Agent（LLM 選工具＋Python 算）</th></tr>
@@ -184,16 +184,16 @@ code { background: #CFE8E3; padding: 0 4px; border-radius: 4px }
 <p><b>使用工具</b>：Claude Code（Anthropic，Claude Opus 5.5）</p>
 <p><b>我給的 Prompt</b>：「協助我完成期末專案」→ 讓 AI 先讀我的期末提案（Final_繳交內容.txt）與 HW6～HW8 程式，再「直接照提案開工」。</p>
 <p><b>AI 協助的部分</b></p>
-<ul><li>依我的提案架構撰寫 <code>labagent/</code> 程式（工具、Agent 流程、Gradio）與 42 個自動測試</li>
+<ul><li>依我的提案架構撰寫 <code>labagent/</code> 程式（工具、Agent 流程、Gradio）與 43 個自動測試</li>
 <li>跑真實 Groq 輸出、找出問題並修改提示詞（第 7、8 頁的過程）</li>
 <li>評估腳本、Colab 筆記本、本簡報的版面</li></ul>
 <p><b>我自己的部分</b>：專案構想與提案、HW6 人設、HW7 守則 RAG 與向量庫、HW12 角色設計、化學品表內容核對、Demo 錄影與 Colab 實測</p>
 <div class="card teal"><b>我理解後的說明</b>（請改成自己的話）：＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿</div>
 </div><div>
-<figure><div class="todo" style="max-height:230px">📷 截圖待補：ai_prompt.png<br><small>Claude Code 對話截圖：Prompt 與 AI 的回覆</small></div></figure>
-<figure><div class="todo" style="max-height:230px">📷 截圖待補：ai_result.png<br><small>Claude Code 截圖：AI 產生的程式／測試結果</small></div></figure>
+<figure><img src="img/ai_prompt.png" style="max-height:230px"><figcaption>Claude Code 對話截圖：Prompt 與 AI 的回覆</figcaption></figure>
+<figure><img src="img/ai_result.png" style="max-height:230px"><figcaption>Claude Code 截圖：AI 產生的程式／測試結果</figcaption></figure>
 </div></div></section><section><h3>Colab 實作與執行截圖</h3>
-<p>📓 Colab：<a href="（請填入 Colab 共用連結）">（請填入 Colab 共用連結）</a>　　💻 GitHub：<a href="https://github.com/Alan47495/genai-final-lab-agent">https://github.com/Alan47495/genai-final-lab-agent</a></p>
-<div class="cols"><figure><div class="todo" style="max-height:400px">📷 截圖待補：colab_tests.png<br><small>Colab：42 個自動測試全部通過</small></div></figure><figure><div class="todo" style="max-height:400px">📷 截圖待補：colab_gradio.png<br><small>Colab：Gradio 公開網址與執行畫面</small></div></figure></div>
+<p>📓 Colab：<a href="https://colab.research.google.com/drive/1K8bVxi3ihlxADEdgAIRt-EeO8MKkyWHd?usp=sharing">https://colab.research.google.com/drive/1K8bVxi3ihlxADEdgAIRt-EeO8MKkyWHd?usp=sharing</a>　　💻 GitHub：<a href="https://github.com/Alan47495/genai-final-lab-agent">https://github.com/Alan47495/genai-final-lab-agent</a></p>
+<div class="cols"><figure><img src="img/colab_tests.png" style="max-height:400px"><figcaption>Colab：自動測試全部通過</figcaption></figure><figure><img src="img/colab_gradio.png" style="max-height:400px"><figcaption>Colab：Gradio 公開網址與執行畫面</figcaption></figure></div>
 <p class="small">助教執行方式：Colab 左側 🔑 新增名為 <code>Groq</code> 的密鑰 → 執行階段 → 全部執行；程式碼與向量庫都會自動從 GitHub 下載。</p>
 </section></body></html>

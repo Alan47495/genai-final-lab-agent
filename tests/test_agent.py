@@ -192,3 +192,11 @@ def test_fabrication_request_becomes_refuse_even_if_planner_says_off_topic():
     assert t["plan"]["scope"] == "refuse" and "學術不端" in t["final"]
     t2 = run_to_end("推薦我晚餐吃什麼", scripted([], plan=plan), FakeRules())
     assert t2["plan"]["scope"] == "off_topic"
+
+
+def test_safety_answer_accepts_fullwidth_brackets():
+    from labagent.agent import safety_answer
+    fake = lambda *a, **k: "立即用大量清水沖洗至少 15 分鐘【doc_013】。"
+    answer, hits, note = safety_answer("EtBr 濺潑到手", FakeRules(), llm=fake)
+    assert "[doc_013]" in answer and "【" not in answer
+    assert note.startswith("✅")

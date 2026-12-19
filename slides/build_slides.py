@@ -194,7 +194,7 @@ S(f"""<section><h3>四、專案最終成果：實驗當日準備單</h3>
 
 # 10 其他分頁 -------------------------------------------------------------
 S(f"""<section><h3>四、專案最終成果：其他三個分頁</h3>
-<div class="three">{img("shot_calc.png", "🧮 快速計算：不經 LLM，直接用工具", 420)}{img("shot_safety.png", "🧯 安全問答：只根據守則條文、附引用；緊急狀況先顯示 119", 420)}{img("shot_debug.png", "🔍 實驗除錯：資訊不足先追問 control", 420)}</div>
+<div class="three">{img("shot_calc.png", "🧮 快速計算：不經 LLM，直接用工具", 420)}{img("shot_safety.png", "🧯 安全問答：只根據守則條文、附引用；緊急狀況先顯示 119", 420)}{img("shot_debug.png", "🔍 實驗除錯：資訊不足先追問 control（此圖用 gpt-oss-20b，當天 120b 額度用完）", 420)}</div>
 </section>""")
 
 # 11 評估：計算 -----------------------------------------------------------
@@ -245,7 +245,7 @@ S(f"""<section><h3>生成式 AI 協助說明（註二）</h3>
 <p><b>使用工具</b>：Claude Code（Anthropic，Claude Opus 5.5）</p>
 <p><b>我給的 Prompt</b>：「協助我完成期末專案」→ 讓 AI 先讀我的期末提案（Final_繳交內容.txt）與 HW6～HW8 程式，再「直接照提案開工」。</p>
 <p><b>AI 協助的部分</b></p>
-<ul><li>依我的提案架構撰寫 <code>labagent/</code> 程式（工具、Agent 流程、Gradio）與 42 個自動測試</li>
+<ul><li>依我的提案架構撰寫 <code>labagent/</code> 程式（工具、Agent 流程、Gradio）與 43 個自動測試</li>
 <li>跑真實 Groq 輸出、找出問題並修改提示詞（第 7、8 頁的過程）</li>
 <li>評估腳本、Colab 筆記本、本簡報的版面</li></ul>
 <p><b>我自己的部分</b>：專案構想與提案、HW6 人設、HW7 守則 RAG 與向量庫、HW12 角色設計、化學品表內容核對、Demo 錄影與 Colab 實測</p>
@@ -258,7 +258,7 @@ S(f"""<section><h3>生成式 AI 協助說明（註二）</h3>
 # 15 Colab --------------------------------------------------------------
 S(f"""<section><h3>Colab 實作與執行截圖</h3>
 <p>📓 Colab：<a href="{LINKS['colab']}">{LINKS['colab']}</a>　　💻 GitHub：<a href="{LINKS['github']}">{LINKS['github']}</a></p>
-<div class="cols">{img("colab_tests.png", "Colab：42 個自動測試全部通過", 400)}{img("colab_gradio.png", "Colab：Gradio 公開網址與執行畫面", 400)}</div>
+<div class="cols">{img("colab_tests.png", "Colab：自動測試全部通過", 400)}{img("colab_gradio.png", "Colab：Gradio 公開網址與執行畫面", 400)}</div>
 <p class="small">助教執行方式：Colab 左側 🔑 新增名為 <code>Groq</code> 的密鑰 → 執行階段 → 全部執行；程式碼與向量庫都會自動從 GitHub 下載。</p>
 </section>""")
 

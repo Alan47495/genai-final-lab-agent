@@ -469,7 +469,7 @@ def safety_answer(question, rules, llm=None):
             chems.append(chem_hazard(cid))
     payload = {"question": question, "rules": [{"doc_id": h["doc_id"], "title": h["title"], "text": h["text"][:700]} for h in hits],
                "chemicals": [{k: v for k, v in c.items() if k not in ("key_numbers", "rule_query")} for c in chems[:3]]}
-    answer = llm(prompts.SAFETY_QA_PROMPT, json.dumps(payload, ensure_ascii=False), 0.2, 2500)
+    answer = normalize_citations(llm(prompts.SAFETY_QA_PROMPT, json.dumps(payload, ensure_ascii=False), 0.2, 2500))
     cited = set(re.findall(r"\[(doc_\d{3})\]", answer))
     allowed = {h["doc_id"] for h in hits}
     if cited - allowed:
@@ -495,4 +495,4 @@ def debug_reply(message, history, llm=None):
         from .llm import call_llm as llm
     recent = [{"role": m["role"], "content": str(m["content"])[:1500]} for m in (history or [])[-6:]]
     payload = {"conversation_so_far": recent, "new_message": message}
-    return llm(prompts.DEBUG_PROMPT, json.dumps(payload, ensure_ascii=False), 0.4, 2000)
+    return normalize_citations(llm(prompts.DEBUG_PROMPT, json.dumps(payload, ensure_ascii=False), 0.4, 2000))
