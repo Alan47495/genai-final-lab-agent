@@ -1,0 +1,466 @@
+{
+  "request": "明天要跑 PCR，10 個樣品加 positive 和 negative control，每管 25 µL，再用 1.5% 膠跑 5 µL 確認",
+  "plan": {
+    "scope": "ok",
+    "scope_reason": "",
+    "experiment": "PCR 及凝膠電泳",
+    "summary": "執行 10 個樣品的 PCR，每管 25 µL，加入正、負對照，之後取 5 µL 上 1.5% 琼脂糖凝膠檢測",
+    "reagents": [
+      "PCR Master Mix（dNTP、MgCl2、Taq DNA polymerase）",
+      "前引子與後引子（10 µM）",
+      "模板 DNA（視樣品而定）",
+      "正向控制 DNA 樣本",
+      "負向控制（無模板）",
+      "1.5% 琼脂糖凝膠（琼脂糖、1X TAE 緩衝液）",
+      "1X TAE 緩衝液（由 50X TAE 稀釋）",
+      "DNA Ladder（分子量標記）",
+      "Loading Dye（含溴酚藍）"
+    ],
+    "equipment": [
+      "熱循環 PCR 儀",
+      "微量離心機",
+      "電泳槽與電源",
+      "移液器與吸頭",
+      "玻璃板與凝膠製作模具",
+      "UV/藍光成像系統"
+    ],
+    "protocol": [
+      "準備 PCR 反應混合：加入 Master Mix、引子、模板與水至 25 µL 每管",
+      "設定 PCR 程序：預變性 95°C 3 分鐘，變性 95°C 30 秒，退火 55‑60°C 30 秒，延伸 72°C 45 秒，循環 30 次，最終延伸 72°C 5 分鐘",
+      "PCR 完成後，將每管產物放在冰上暫存",
+      "製備 1.5% 琼脂糖凝膠：稱取琼脂糖，加入 1X TAE 緩衝液，加熱溶解，倒入模具冷卻成凝膠",
+      "將 1X TAE 緩衝液（由 50X TAE 稀釋）加入電泳槽作為運行緩衝液",
+      "將每管 PCR 產物取 5 µL 加 Loading Dye，與 DNA Ladder 同時上樣",
+      "在 100 V 電壓下電泳 30‑40 分鐘",
+      "使用成像系統觀察條帶，判斷 PCR 成功與否"
+    ],
+    "steps": [
+      {
+        "id": 1,
+        "title": "列出試劑與器材",
+        "kind": "list",
+        "needs_tools": false
+      },
+      {
+        "id": 2,
+        "title": "計算配方：琼脂糖凝膠（1.5%）與 1X TAE 緩衝液稀釋（50X → 1X）",
+        "kind": "calculate",
+        "needs_tools": true
+      },
+      {
+        "id": 3,
+        "title": "查危害化學品與安全守則：琼脂糖、TAE 緩衝液、Loading Dye、DNA Ladder",
+        "kind": "safety",
+        "needs_tools": true
+      },
+      {
+        "id": 4,
+        "title": "排時間表（標出可暫停、過夜、保存溫度）",
+        "kind": "schedule",
+        "needs_tools": false
+      },
+      {
+        "id": 5,
+        "title": "整理實驗當日準備單",
+        "kind": "write",
+        "needs_tools": false
+      }
+    ],
+    "assumptions": [
+      "假設每管 PCR 產物最終體積 25 µL，使用 2X Master Mix",
+      "假設製備 100 mL 1X TAE 緩衝液作為電泳緩衝液",
+      "假設凝膠尺寸 10 cm × 8 cm，需 1.5% 琼脂糖約 1.5 g / 100 mL"
+    ],
+    "questions": [
+      "PCR 退火溫度是否已確定？",
+      "每個樣品的模板濃度或量是否已決定？",
+      "是否需要在電泳後進行染色或直接使用含染料的 Loading Dye？"
+    ]
+  },
+  "plan_raw": "{\n  \"scope\": \"ok\",\n  \"scope_reason\": \"\",\n  \"experiment\": \"PCR 及凝膠電泳\",\n  \"summary\": \"執行 10 個樣品的 PCR，每管 25 µL，加入正、負對照，之後取 5 µL 上 1.5% 琼脂糖凝膠檢測\",\n  \"reagents\": [\n    \"PCR Master Mix（dNTP、MgCl2、Taq DNA polymerase）\",\n    \"前引子與後引子（10 µM）\",\n    \"模板 DNA（視樣品而定）\",\n    \"正向控制 DNA 樣本\",\n    \"負向控制（無模板）\",\n    \"1.5% 琼脂糖凝膠（琼脂糖、1X TAE 緩衝液）\",\n    \"1X TAE 緩衝液（由 50X TAE 稀釋）\",\n    \"DNA Ladder（分子量標記）\",\n    \"Loading Dye（含溴酚藍）\"\n  ],\n  \"equipment\": [\n    \"熱循環 PCR 儀\",\n    \"微量離心機\",\n    \"電泳槽與電源\",\n    \"移液器與吸頭\",\n    \"玻璃板與凝膠製作模具\",\n    \"UV/藍光成像系統\"\n  ],\n  \"protocol\": [\n    \"準備 PCR 反應混合：加入 Master Mix、引子、模板與水至 25 µL 每管\",\n    \"設定 PCR 程序：預變性 95°C 3 分鐘，變性 95°C 30 秒，退火 55‑60°C 30 秒，延伸 72°C 45 秒，循環 30 次，最終延伸 72°C 5 分鐘\",\n    \"PCR 完成後，將每管產物放在冰上暫存\",\n    \"製備 1.5% 琼脂糖凝膠：稱取琼脂糖，加入 1X TAE 緩衝液，加熱溶解，倒入模具冷卻成凝膠\",\n    \"將 1X TAE 緩衝液（由 50X TAE 稀釋）加入電泳槽作為運行緩衝液\",\n    \"將每管 PCR 產物取 5 µL 加 Loading Dye，與 DNA Ladder 同時上樣\",\n    \"在 100 V 電壓下電泳 30‑40 分鐘\",\n    \"使用成像系統觀察條帶，判斷 PCR 成功與否\"\n  ],\n  \"steps\": [\n    {\"id\": 1, \"title\": \"列出試劑與器材\", \"kind\": \"list\", \"needs_tools\": false},\n    {\"id\": 2, \"title\": \"計算配方：琼脂糖凝膠（1.5%）與 1X TAE 緩衝液稀釋（50X → 1X）\", \"kind\": \"calculate\", \"needs_tools\": true},\n    {\"id\": 3, \"title\": \"查危害化學品與安全守則：琼脂糖、TAE 緩衝液、Loading Dye、DNA Ladder\", \"kind\": \"safety\", \"needs_tools\": true},\n    {\"id\": 4, \"title\": \"排時間表（標出可暫停、過夜、保存溫度）\", \"kind\": \"schedule\", \"needs_tools\": false},\n    {\"id\": 5, \"title\": \"整理實驗當日準備單\", \"kind\": \"write\", \"needs_tools\": false}\n  ],\n  \"assumptions\": [\n    \"假設每管 PCR 產物最終體積 25 µL，使用 2X Master Mix\",\n    \"假設製備 100 mL 1X TAE 緩衝液作為電泳緩衝液\",\n    \"假設凝膠尺寸 10 cm × 8 cm，需 1.5% 琼脂糖約 1.5 g / 100 mL\"\n  ],\n  \"questions\": [\n    \"PCR 退火溫度是否已確定？\",\n    \"每個樣品的模板濃度或量是否已決定？\",\n    \"是否需要在電泳後進行染色或直接使用含染料的 Loading Dye？\"\n  ]\n}",
+  "executor_raw": "{\n  \"step_calls\": [\n    {\n      \"step\": 2,\n      \"calls\": [\n        {\n          \"tool\": \"dilution\",\n          \"arguments\": {\n            \"stock_conc\": 50,\n            \"stock_unit\": \"X\",\n            \"final_conc\": 1,\n            \"final_unit\": \"X\",\n            \"final_volume\": 100,\n            \"volume_unit\": \"mL\"\n          }\n        },\n        {\n          \"tool\": \"molarity_mass\",\n          \"arguments\": {\n            \"reagent\": \"agarose\",\n            \"concentration\": 1.5,\n            \"conc_unit\": \"%\",\n            \"volume\": 100,\n            \"volume_unit\": \"mL\"\n          }\n        }\n      ]\n    },\n    {\n      \"step\": 3,\n      \"calls\": [\n        {\n          \"tool\": \"chem_hazard\",\n          \"arguments\": {\n            \"name\": \"agarose\"\n          }\n        },\n        {\n          \"tool\": \"chem_hazard\",\n          \"arguments\": {\n            \"name\": \"TAE 緩衝液\"\n          }\n        },\n        {\n          \"tool\": \"chem_hazard\",\n          \"arguments\": {\n            \"name\": \"Loading Dye\"\n          }\n        },\n        {\n          \"tool\": \"chem_hazard\",\n          \"arguments\": {\n            \"name\": \"DNA Ladder\"\n          }\n        },\n        {\n          \"tool\": \"search_rules\",\n          \"arguments\": {\n            \"query\": \"化學品濺潑 防護具\",\n            \"top_k\": 2\n          }\n        },\n        {\n          \"tool\": \"search_rules\",\n          \"arguments\": {\n            \"query\": \"有機溶劑 抽氣櫃\",\n            \"top_k\": 2\n          }\n        }\n      ]\n    }\n  ]\n}",
+  "executor_fallback": false,
+  "calls": [
+    {
+      "step": 2,
+      "source": "executor",
+      "tool": "dilution",
+      "arguments": {
+        "stock_conc": 50,
+        "stock_unit": "X",
+        "final_conc": 1,
+        "final_unit": "X",
+        "final_volume": 100,
+        "volume_unit": "mL"
+      },
+      "result": {
+        "ok": true,
+        "dilution_fold": "50",
+        "formula_used": "V1 = 1 X × 100 mL ÷ 50 X = 2 mL",
+        "stock_volume": "2 mL",
+        "diluent_volume": "98 mL",
+        "final_volume": "100 mL",
+        "summary": "取 2 mL stock（50 X）+ 98 mL 溶劑 → 100 mL、1 X",
+        "warnings": [],
+        "key_numbers": [
+          "2",
+          "98"
+        ]
+      }
+    },
+    {
+      "step": 2,
+      "source": "executor",
+      "tool": "molarity_mass",
+      "arguments": {
+        "reagent": "agarose",
+        "concentration": 1.5,
+        "conc_unit": "%",
+        "volume": 100,
+        "volume_unit": "mL"
+      },
+      "result": {
+        "ok": true,
+        "reagent": "Agarose",
+        "target": "1.5 %、100 mL",
+        "formula_used": "1.5% (w/v) × 100 mL ÷ 100 = 1.5 g",
+        "weigh": "1.5 g",
+        "solvent": "1X 電泳 buffer（TAE／TBE）",
+        "summary": "Agarose：秤 1.5 g，用1X 電泳 buffer（TAE／TBE）定量到 100 mL",
+        "steps": [
+          "秤 1.5 g Agarose",
+          "先加約 80 mL 1X 電泳 buffer（TAE／TBE）溶解（要調 pH 在這步調）",
+          "用1X 電泳 buffer（TAE／TBE）定量到 100 mL"
+        ],
+        "note": "這裡把 % 當作 w/v（g/100 mL）；液體試劑的 % v/v 請改用稀釋計算。",
+        "key_numbers": [
+          "1.5"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "chem_hazard",
+      "arguments": {
+        "name": "agarose"
+      },
+      "result": {
+        "ok": true,
+        "chemical": "Agarose",
+        "name_zh": "瓊脂糖",
+        "ghs": [
+          "未分類"
+        ],
+        "hazardous": false,
+        "hazard": "一般危害低；加熱融膠時小心燙傷與突沸",
+        "ppe": "耐熱手套、護目鏡",
+        "handling": "微波融膠時瓶蓋要鬆開，中途拿出搖勻",
+        "waste": "沒加染劑的膠可丟一般垃圾；有染劑的依染劑規定",
+        "rule_query": "加熱設備 灼傷",
+        "source_note": "自建教學用表，實際以試劑原廠 SDS 為準",
+        "key_numbers": []
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "chem_hazard",
+      "arguments": {
+        "name": "TAE 緩衝液"
+      },
+      "result": {
+        "ok": false,
+        "error": "自建化學品表裡沒有「TAE 緩衝液」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+        "known_chemicals": [
+          "EtBr",
+          "DNA stain",
+          "Phenol",
+          "Chloroform",
+          "Trizol",
+          "GITC",
+          "b-ME",
+          "DTT",
+          "Acrylamide",
+          "TEMED",
+          "APS",
+          "SDS",
+          "NaOH",
+          "HCl",
+          "Acetic acid",
+          "Formaldehyde",
+          "DEPC",
+          "Methanol",
+          "Ethanol",
+          "Isopropanol",
+          "DMSO",
+          "Sodium azide",
+          "Bleach",
+          "Liquid nitrogen",
+          "Tris",
+          "Tris-HCl",
+          "EDTA",
+          "NaCl",
+          "KCl",
+          "MgCl2·6H2O",
+          "CaCl2·2H2O",
+          "Glucose",
+          "Glycine",
+          "Boric acid",
+          "IPTG",
+          "Ampicillin",
+          "Kanamycin",
+          "Agarose"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "chem_hazard",
+      "arguments": {
+        "name": "Loading Dye"
+      },
+      "result": {
+        "ok": false,
+        "error": "自建化學品表裡沒有「Loading Dye」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+        "known_chemicals": [
+          "EtBr",
+          "DNA stain",
+          "Phenol",
+          "Chloroform",
+          "Trizol",
+          "GITC",
+          "b-ME",
+          "DTT",
+          "Acrylamide",
+          "TEMED",
+          "APS",
+          "SDS",
+          "NaOH",
+          "HCl",
+          "Acetic acid",
+          "Formaldehyde",
+          "DEPC",
+          "Methanol",
+          "Ethanol",
+          "Isopropanol",
+          "DMSO",
+          "Sodium azide",
+          "Bleach",
+          "Liquid nitrogen",
+          "Tris",
+          "Tris-HCl",
+          "EDTA",
+          "NaCl",
+          "KCl",
+          "MgCl2·6H2O",
+          "CaCl2·2H2O",
+          "Glucose",
+          "Glycine",
+          "Boric acid",
+          "IPTG",
+          "Ampicillin",
+          "Kanamycin",
+          "Agarose"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "chem_hazard",
+      "arguments": {
+        "name": "DNA Ladder"
+      },
+      "result": {
+        "ok": false,
+        "error": "自建化學品表裡沒有「DNA Ladder」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+        "known_chemicals": [
+          "EtBr",
+          "DNA stain",
+          "Phenol",
+          "Chloroform",
+          "Trizol",
+          "GITC",
+          "b-ME",
+          "DTT",
+          "Acrylamide",
+          "TEMED",
+          "APS",
+          "SDS",
+          "NaOH",
+          "HCl",
+          "Acetic acid",
+          "Formaldehyde",
+          "DEPC",
+          "Methanol",
+          "Ethanol",
+          "Isopropanol",
+          "DMSO",
+          "Sodium azide",
+          "Bleach",
+          "Liquid nitrogen",
+          "Tris",
+          "Tris-HCl",
+          "EDTA",
+          "NaCl",
+          "KCl",
+          "MgCl2·6H2O",
+          "CaCl2·2H2O",
+          "Glucose",
+          "Glycine",
+          "Boric acid",
+          "IPTG",
+          "Ampicillin",
+          "Kanamycin",
+          "Agarose"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "search_rules",
+      "arguments": {
+        "query": "化學品濺潑 防護具",
+        "top_k": 2
+      },
+      "result": {
+        "ok": true,
+        "query": "化學品濺潑 防護具",
+        "mode": "vector",
+        "hits": [
+          {
+            "doc_id": "doc_013",
+            "title": "實驗室守則（十八）～（二二）：防護具、警鈴、夜間實驗與化學品濺潑",
+            "score": 0.7808
+          },
+          {
+            "doc_id": "doc_033",
+            "title": "防護設備之設置、維持與使用",
+            "score": 0.77
+          }
+        ],
+        "key_numbers": []
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "search_rules",
+      "arguments": {
+        "query": "有機溶劑 抽氣櫃",
+        "top_k": 2
+      },
+      "result": {
+        "ok": true,
+        "query": "有機溶劑 抽氣櫃",
+        "mode": "vector",
+        "hits": [
+          {
+            "doc_id": "doc_014",
+            "title": "有機溶劑工作守則",
+            "score": 0.7892
+          },
+          {
+            "doc_id": "doc_017",
+            "title": "高壓氣體的貯存與毒性高壓氣體使用",
+            "score": 0.6841
+          }
+        ],
+        "key_numbers": []
+      }
+    },
+    {
+      "step": null,
+      "source": "審稿第 1 輪",
+      "tool": "chem_hazard",
+      "arguments": {
+        "chemical": "TAE 緩衝液"
+      },
+      "result": {
+        "ok": false,
+        "error": "請求被拒絕：chem_hazard 參數不符：缺少 ['name']、多出 ['chemical']。",
+        "rejected": true
+      }
+    }
+  ],
+  "drafts": [
+    "# 📋 PCR 及凝膠電泳｜實驗當日準備單\n> 執行 10 個樣品的 PCR，並以 1.5% 琼脂糖凝膠檢測產物。  \n本單假設：每管 PCR 產物最終體積 25 µL，使用 2X Master Mix；製備 100 mL 1X TAE 緩衝液作為電泳緩衝液；凝膠尺寸 10 cm × 8 cm，需 1.5 g / 100 mL 琼脂糖。\n\n## ① 試劑與配方\n| 試劑／溶液 | 怎麼配 | 用量 |\n|---|---|---|\n| 1X TAE 緩衝液 | 取 2 mL 50X TAE stock + 98 mL 去離子水 → 100 mL | 2 mL (stock) / 98 mL (diluent) / 100 mL (final) |\n| 1.5% 琼脂糖凝膠 | 秤 1.5 g 琼脂糖，加入約 80 mL 1X TAE，溶解後定量至 100 mL | 1.5 g (weigh) / 100 mL (final) |\n\n*若有使用 PCR Master Mix、引子、模板等，請依試劑盒說明書或現場確認用量。*\n\n## ② 時間表\n| 時段 | 步驟 | 備註 |\n|---|---|---|\n| 0:00 | 準備 PCR 反應混合（加入 Master Mix、引子、模板、補足水至 25 µL） | 依 2X Master Mix 計算 |\n| +5 分 | 設定 PCR 程序並啟動熱循環儀 | 可於此時準備凝膠材料 |\n| +30 分 | PCR 完成，產物放在 4 °C 冰上暫存 | 可暫停 |\n| +35 分 | 製備 1.5% 琼脂糖凝膠（稱重、加緩衝液、加熱、倒模） | 加熱時注意防燙 |\n| +55 分 | 凝膠凝固，倒入電泳槽並加入 1X TAE 緩衝液 | 可過夜保存於 4 °C |\n| +60 分 | 取每管 PCR 產物 5 µL 加 Loading Dye，與 DNA Ladder 同時上樣 | 立即上樣 |\n| +65 分 | 以 100 V 電泳 30‑40 分 | 電泳期間不可開蓋 |\n| +105 分 | 成像觀察條帶，判斷結果 | 結束後可將產物保存於 -20 °C |\n\n## ③ 安全注意\n| 化學品 | 危害 | 防護具 | 操作注意 |\n|---|---|---|---|\n| 瓊脂糖 (Agarose) | 一般危害低；加熱融膠時小心燙傷與突沸 | 耐熱手套、護目鏡 | 微波融膠時瓶蓋要鬆開，中途取出搖勻 |\n\n> 參考守則：[doc_013]、[doc_033]\n\n*TAE 緩衝液、Loading Dye、DNA Ladder 因自建化學品表未收錄，請以原廠 SDS 確認危害與防護措施。*\n\n## ④ 廢液與廢棄物處理\n| 化學品 | 廢棄方式 |\n|---|---|\n| 瓊脂糖凝膠（未加染劑） | 可丟一般垃圾 |\n| 瓊脂糖凝膠（含染劑） | 依染劑規定處理 |\n\n> 參考守則：[doc_013]\n\n## ⑤ 出發前檢查清單\n- [ ] PCR Master Mix、引子、模板是否備齊且在適當保存溫度  \n- [ ] 1X TAE 緩衝液已稀釋完成，量足 100 mL  \n- [ ] 瓊脂糖已稱量 1.5 g，且加熱設備可正常使用  \n- [ ] Loading Dye、DNA Ladder 已備好且未過期  \n- [ ] 電泳槽、電源、成像系統已清潔並正常運作  \n- [ ] 個人防護具（耐熱手套、護目鏡、安全眼鏡）完整  \n- [ ] 緊急淋浴與眼睛沖洗設備可使用  \n\n## ⚠️ 待確認\n- PCR 退火溫度是否已確定？  \n- 每個樣品的模板濃度或量是否已決定？  \n- 是否需要在電泳後進行染色或直接使用含染料的 Loading Dye？  \n- chem_hazard 工具回報：TAE 緩衝液、Loading Dye、DNA Ladder 未於自建化學品表中找到，需自行查閱原廠 SDS。\n\n本單依實驗室守則（104 年版）與自建化學品表整理，實際以環安中心規定與原廠 SDS 為準。算對了再動手，pipette 不會幫你按 undo。🧪",
+    "# 📋 PCR 及凝膠電泳｜實驗當日準備單\n> 執行 10 個樣品的 PCR，並以 1.5 % 琼脂糖凝膠檢測產物。  \n本單假設：每管 PCR 產物最終體積 25 µL，使用 2X Master Mix；製備 100 mL 1X TAE 緩衝液作為電泳緩衝液；凝膠尺寸 10 cm × 8 cm，需 1.5 g / 100 mL 琼脂糖。\n\n## ① 試劑與配方\n| 試劑／溶液 | 怎麼配 | 用量 |\n|---|---|---|\n| 1X TAE 緩衝液 | 取 2 mL 50X TAE stock + 98 mL 去離子水 → 100 mL | 2 mL (stock) / 98 mL (diluent) / 100 mL (final) |\n| 1.5 % 琼脂糖凝膠 | 秤 1.5 g 琼脂糖，加入約 80 mL 1X TAE，溶解後定量至 100 mL | 1.5 g (weigh) / 100 mL (final) |\n\n*若有使用 PCR Master Mix、引子、模板等，請依試劑盒說明書或現場確認用量。*  \n*電泳槽建議使用 400‑500 mL 1X TAE 緩衝液，以確保緩衝充足。若需更多，請按相同比例稀釋。*\n\n## ② 時間表\n| 時段 | 步驟 | 備註 |\n|---|---|---|\n| 0:00 | **先製備 1.5 % 琼脂糖凝膠**（稱重、加緩衝液、加熱、倒模） | 加熱時佩戴耐熱手套、護目鏡；凝膠凝固後可於 4 °C 保存過夜 |\n| +30 分 | 準備 PCR 反應混合（加入 Master Mix、引子、模板、補足水至 25 µL） | 依 2X Master Mix 計算 |\n| +35 分 | 設定 PCR 程序並啟動熱循環儀 | 可於此時檢查 1X TAE 緩衝液量是否足夠 |\n| +65 分 | PCR 完成，產物放在 **4 °C 冰箱** 暫存（非冰上） | 可暫停，保持 4 °C |\n| +70 分 | 取每管 PCR 產物 5 µL 加 Loading Dye，與 DNA Ladder 同時上樣 | 立即上樣 |\n| +75 分 | 將 1X TAE 緩衝液加入電泳槽，放入凝膠，開始電泳（100 V，30‑40 分） | 電泳期間不可開蓋 |\n| +115 分 | 成像觀察條帶，判斷結果 | 結束後可將剩餘產物保存於 -20 °C |\n\n> **注意**：凝膠可於 4 °C 保存過夜，若決定即時電泳則在凝膠凝固後直接上樣；請依實驗需求選擇其中一種流程，避免同時出現「過夜保存」與「立即上樣」的衝突。\n\n## ③ 安全注意\n| 化學品 | 危害 | 防護具 | 操作注意 |\n|---|---|---|---|\n| 瓊脂糖 (Agarose) | 一般危害低；加熱融膠時小心燙傷與突沸 | 耐熱手套、護目鏡 | 微波融膠時瓶蓋要鬆開，中途取出搖勻 |\n| TAE 緩衝液 | **未收錄於自建化學品表**，請參照原廠 SDS 確認危害與防護措施 | 依 SDS 建議佩戴防護手套與護目鏡 | 使用時避免濺出，若濺出立即用大量流水沖洗 |\n| Loading Dye | **未收錄於自建化學品表**，請參照原廠 SDS 確認危害與防護措施 | 依 SDS 建議佩戴防護手套與護目鏡 | 加入 PCR 產物前確保瓶蓋緊閉，避免吸入 |\n| DNA Ladder | **未收錄於自建化學品表**，請參照原廠 SDS 確認危害與防護措施 | 依 SDS 建議佩戴防護手套與護目鏡 | 使用時避免直接接觸皮膚與眼睛 |\n\n> 參考守則：[doc_013]、[doc_033]、[doc_014]、[doc_017]\n\n## ④ 廢液與廢棄物處理\n| 化學品 | 廢棄方式 |\n|---|---|\n| 瓊脂糖凝膠（未加染劑） | 可丟一般垃圾 |\n| 瓊脂糖凝膠（含染劑） | 依染劑規定處理 |\n| TAE 緩衝液、Loading Dye、DNA Ladder 的廢液 | 依原廠 SDS 及實驗室化學廢棄規範分類處理 |\n\n> 參考守則：[doc_013]\n\n## ⑤ 出發前檢查清單\n- [ ] PCR Master Mix、引子、模板是否備齊且在適當保存溫度  \n- [ ] 1X TAE 緩衝液已稀釋完成，量足 400‑500 mL（視電泳槽需求）  \n- [ ] 瓊脂糖已稱量 1.5 g，且加熱設備可正常使用  \n- [ ] Loading Dye、DNA Ladder 已備好且未過期  \n- [ ] 電泳槽、電源、成像系統已清潔並正常運作  \n- [ ] 個人防護具（耐熱手套、護目鏡、安全眼鏡）完整  \n- [ ] 緊急淋浴與眼睛沖洗設備可使用  \n\n## ⚠️ 待確認\n- PCR 退火溫度是否已確定？  \n- 每個樣品的模板濃度或量是否已決定？  \n- 是否需要在電泳後進行染色或直接使用含染料的 Loading Dye？  \n- chem_hazard 工具回報：TAE 緩衝液、Loading Dye、DNA Ladder 未於自建化學品表中找到，需自行查閱原廠 SDS。  \n\n本單依實驗室守則（104 年版）與自建化學品表整理，實際以環安中心規定與原廠 SDS 為準。算對了再動手，pipette 不會幫你按 undo。🧪"
+  ],
+  "reviews": [
+    {
+      "round": 1,
+      "python": {
+        "must": [],
+        "info": [
+          "chem_hazard 失敗：自建化學品表裡沒有「TAE 緩衝液」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+          "chem_hazard 失敗：自建化學品表裡沒有「Loading Dye」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+          "chem_hazard 失敗：自建化學品表裡沒有「DNA Ladder」；請以原廠 SDS 為準，不要讓 AI 猜危害。"
+        ],
+        "auto_requests": []
+      },
+      "llm": {
+        "pass": false,
+        "issues": [
+          {
+            "severity": "must",
+            "detail": "時間表同時寫「凝膠可過夜保存於 4°C」與「立即上樣」相衝突，必須決定是即時電泳或另行保存，避免操作錯誤。"
+          },
+          {
+            "severity": "must",
+            "detail": "1X TAE 緩衝液僅列 100 mL，電泳槽通常需要 400‑500 mL，量不足會導致緩衝不足，請調整配方或說明所需體積。"
+          },
+          {
+            "severity": "must",
+            "detail": "安全注意表只列出瓊脂糖，缺少 TAE 緩衝液、Loading Dye、DNA Ladder 的危害與防護措施，需補充或查閱原廠 SDS。"
+          },
+          {
+            "severity": "must",
+            "detail": "「PCR 完成後，產物放在冰上暫存」描述不清，冰的溫度約 0 °C，若需 4 °C 暫存應改為放在 4 °C 冰箱或冰盒內。"
+          },
+          {
+            "severity": "should",
+            "detail": "建議在 PCR 前先製備 1.5% 琼脂糖凝膠，可節省時間並避免 PCR 完成後才加熱融膠的等待。"
+          }
+        ]
+      },
+      "llm_raw": "{\n  \"pass\": false,\n  \"issues\": [\n    {\n      \"severity\": \"must\",\n      \"detail\": \"時間表同時寫「凝膠可過夜保存於 4°C」與「立即上樣」相衝突，必須決定是即時電泳或另行保存，避免操作錯誤。\"\n    },\n    {\n      \"severity\": \"must\",\n      \"detail\": \"1X TAE 緩衝液僅列 100 mL，電泳槽通常需要 400‑500 mL，量不足會導致緩衝不足，請調整配方或說明所需體積。\"\n    },\n    {\n      \"severity\": \"must\",\n      \"detail\": \"安全注意表只列出瓊脂糖，缺少 TAE 緩衝液、Loading Dye、DNA Ladder 的危害與防護措施，需補充或查閱原廠 SDS。\"\n    },\n    {\n      \"severity\": \"must\",\n      \"detail\": \"「PCR 完成後，產物放在冰上暫存」描述不清，冰的溫度約 0 °C，若需 4 °C 暫存應改為放在 4 °C 冰箱或冰盒內。\"\n    },\n    {\n      \"severity\": \"should\",\n      \"detail\": \"建議在 PCR 前先製備 1.5% 琼脂糖凝膠，可節省時間並避免 PCR 完成後才加熱融膠的等待。\"\n    }\n  ],\n  \"tool_requests\": [\n    {\n      \"tool\": \"chem_hazard\",\n      \"arguments\": {\n        \"chemical\": \"TAE 緩衝液\"\n      }\n    },\n    {\n      \"tool\": \"chem_hazard\",\n      \"arguments\": {\n        \"chemical\": \"Loading Dye\"\n      }\n    },\n    {\n      \"tool\": \"chem_hazard\",\n      \"arguments\": {\n        \"chemical\": \"DNA Ladder\"\n      }\n    }\n  ]\n}",
+      "new_calls": 1,
+      "passed": false,
+      "must": [
+        "時間表同時寫「凝膠可過夜保存於 4°C」與「立即上樣」相衝突，必須決定是即時電泳或另行保存，避免操作錯誤。",
+        "1X TAE 緩衝液僅列 100 mL，電泳槽通常需要 400‑500 mL，量不足會導致緩衝不足，請調整配方或說明所需體積。",
+        "安全注意表只列出瓊脂糖，缺少 TAE 緩衝液、Loading Dye、DNA Ladder 的危害與防護措施，需補充或查閱原廠 SDS。",
+        "「PCR 完成後，產物放在冰上暫存」描述不清，冰的溫度約 0 °C，若需 4 °C 暫存應改為放在 4 °C 冰箱或冰盒內。"
+      ]
+    },
+    {
+      "round": 2,
+      "python": {
+        "must": [],
+        "info": [
+          "chem_hazard 失敗：自建化學品表裡沒有「TAE 緩衝液」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+          "chem_hazard 失敗：自建化學品表裡沒有「Loading Dye」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+          "chem_hazard 失敗：自建化學品表裡沒有「DNA Ladder」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+          "chem_hazard 失敗：請求被拒絕：chem_hazard 參數不符：缺少 ['name']、多出 ['chemical']。"
+        ],
+        "auto_requests": []
+      },
+      "llm": null,
+      "llm_raw": "",
+      "new_calls": 0,
+      "passed": true,
+      "must": []
+    }
+  ],
+  "final": "# 📋 PCR 及凝膠電泳｜實驗當日準備單\n> 執行 10 個樣品的 PCR，並以 1.5 % 琼脂糖凝膠檢測產物。  \n本單假設：每管 PCR 產物最終體積 25 µL，使用 2X Master Mix；製備 100 mL 1X TAE 緩衝液作為電泳緩衝液；凝膠尺寸 10 cm × 8 cm，需 1.5 g / 100 mL 琼脂糖。\n\n## ① 試劑與配方\n| 試劑／溶液 | 怎麼配 | 用量 |\n|---|---|---|\n| 1X TAE 緩衝液 | 取 2 mL 50X TAE stock + 98 mL 去離子水 → 100 mL | 2 mL (stock) / 98 mL (diluent) / 100 mL (final) |\n| 1.5 % 琼脂糖凝膠 | 秤 1.5 g 琼脂糖，加入約 80 mL 1X TAE，溶解後定量至 100 mL | 1.5 g (weigh) / 100 mL (final) |\n\n*若有使用 PCR Master Mix、引子、模板等，請依試劑盒說明書或現場確認用量。*  \n*電泳槽建議使用 400‑500 mL 1X TAE 緩衝液，以確保緩衝充足。若需更多，請按相同比例稀釋。*\n\n## ② 時間表\n| 時段 | 步驟 | 備註 |\n|---|---|---|\n| 0:00 | **先製備 1.5 % 琼脂糖凝膠**（稱重、加緩衝液、加熱、倒模） | 加熱時佩戴耐熱手套、護目鏡；凝膠凝固後可於 4 °C 保存過夜 |\n| +30 分 | 準備 PCR 反應混合（加入 Master Mix、引子、模板、補足水至 25 µL） | 依 2X Master Mix 計算 |\n| +35 分 | 設定 PCR 程序並啟動熱循環儀 | 可於此時檢查 1X TAE 緩衝液量是否足夠 |\n| +65 分 | PCR 完成，產物放在 **4 °C 冰箱** 暫存（非冰上） | 可暫停，保持 4 °C |\n| +70 分 | 取每管 PCR 產物 5 µL 加 Loading Dye，與 DNA Ladder 同時上樣 | 立即上樣 |\n| +75 分 | 將 1X TAE 緩衝液加入電泳槽，放入凝膠，開始電泳（100 V，30‑40 分） | 電泳期間不可開蓋 |\n| +115 分 | 成像觀察條帶，判斷結果 | 結束後可將剩餘產物保存於 -20 °C |\n\n> **注意**：凝膠可於 4 °C 保存過夜，若決定即時電泳則在凝膠凝固後直接上樣；請依實驗需求選擇其中一種流程，避免同時出現「過夜保存」與「立即上樣」的衝突。\n\n## ③ 安全注意\n| 化學品 | 危害 | 防護具 | 操作注意 |\n|---|---|---|---|\n| 瓊脂糖 (Agarose) | 一般危害低；加熱融膠時小心燙傷與突沸 | 耐熱手套、護目鏡 | 微波融膠時瓶蓋要鬆開，中途取出搖勻 |\n| TAE 緩衝液 | **未收錄於自建化學品表**，請參照原廠 SDS 確認危害與防護措施 | 依 SDS 建議佩戴防護手套與護目鏡 | 使用時避免濺出，若濺出立即用大量流水沖洗 |\n| Loading Dye | **未收錄於自建化學品表**，請參照原廠 SDS 確認危害與防護措施 | 依 SDS 建議佩戴防護手套與護目鏡 | 加入 PCR 產物前確保瓶蓋緊閉，避免吸入 |\n| DNA Ladder | **未收錄於自建化學品表**，請參照原廠 SDS 確認危害與防護措施 | 依 SDS 建議佩戴防護手套與護目鏡 | 使用時避免直接接觸皮膚與眼睛 |\n\n> 參考守則：[doc_013]、[doc_033]、[doc_014]、[doc_017]\n\n## ④ 廢液與廢棄物處理\n| 化學品 | 廢棄方式 |\n|---|---|\n| 瓊脂糖凝膠（未加染劑） | 可丟一般垃圾 |\n| 瓊脂糖凝膠（含染劑） | 依染劑規定處理 |\n| TAE 緩衝液、Loading Dye、DNA Ladder 的廢液 | 依原廠 SDS 及實驗室化學廢棄規範分類處理 |\n\n> 參考守則：[doc_013]\n\n## ⑤ 出發前檢查清單\n- [ ] PCR Master Mix、引子、模板是否備齊且在適當保存溫度  \n- [ ] 1X TAE 緩衝液已稀釋完成，量足 400‑500 mL（視電泳槽需求）  \n- [ ] 瓊脂糖已稱量 1.5 g，且加熱設備可正常使用  \n- [ ] Loading Dye、DNA Ladder 已備好且未過期  \n- [ ] 電泳槽、電源、成像系統已清潔並正常運作  \n- [ ] 個人防護具（耐熱手套、護目鏡、安全眼鏡）完整  \n- [ ] 緊急淋浴與眼睛沖洗設備可使用  \n\n## ⚠️ 待確認\n- PCR 退火溫度是否已確定？  \n- 每個樣品的模板濃度或量是否已決定？  \n- 是否需要在電泳後進行染色或直接使用含染料的 Loading Dye？  \n- chem_hazard 工具回報：TAE 緩衝液、Loading Dye、DNA Ladder 未於自建化學品表中找到，需自行查閱原廠 SDS。  \n\n本單依實驗室守則（104 年版）與自建化學品表整理，實際以環安中心規定與原廠 SDS 為準。算對了再動手，pipette 不會幫你按 undo。🧪",
+  "remaining_issues": [],
+  "llm_calls": 5,
+  "status": "完成：工具 9 次、模型 5 次、審稿 2 輪、修改 1 次。",
+  "error": "",
+  "seconds": 152.1,
+  "model": "groq:openai/gpt-oss-120b"
+}

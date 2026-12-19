@@ -1,0 +1,39 @@
+id,name_zh,aliases,mw,density_g_per_ml,ghs,hazard_summary,ppe,handling,waste,rule_query
+EtBr,溴化乙錠,ethidium bromide|溴化乙啶|etbr|eb,394.29,,GHS06 毒性|GHS08 健康危害,吸入有毒；疑似致突變（核酸嵌入劑）,丁腈手套、實驗衣、護目鏡；看 UV 時戴防 UV 面罩,在指定的 EtBr 區域操作，污染的膠、tip、手套不可帶離該區,含 EtBr 的膠與固體另收「EtBr 污染廢棄物」；液體依實驗室規定吸附或另收，不可倒水槽,致突變 毒性化學物質 防護手套 廢液
+DNA stain,核酸染劑（SYBR Safe／GelRed 類）,sybr safe|gelred|gel red|dna dye|dna 染劑|核酸染劑|redsafe,,,依產品 SDS,毒性低於 EtBr，但仍會與核酸結合；DMSO 溶劑型容易經皮吸收,手套、實驗衣,避免皮膚接觸；照膠時戴防 UV 面罩,含染劑的膠依實驗室規定收集，不可丟一般垃圾,化學品標示 廢液
+Phenol,酚,phenol|苯酚|石炭酸|酚,94.11,,GHS05 腐蝕|GHS06 毒性|GHS08 健康危害,吞食、皮膚接觸、吸入有毒；造成嚴重灼傷；可經皮膚快速吸收,丁腈手套（建議雙層）、實驗衣、護目鏡,一定在抽氣櫃內操作；濺到皮膚立刻大量沖水,收「含酚有機廢液」，不可倒水槽,抽氣櫃 化學品濺潑 有機溶劑
+Chloroform,氯仿,chloroform|三氯甲烷|氯仿,119.38,1.48,GHS06 毒性|GHS08 健康危害|GHS07 刺激,吸入有害；疑似致癌；會損害肝臟與中樞神經,丁腈手套（氯仿會穿透乳膠手套）、實驗衣、護目鏡,只在抽氣櫃內操作，用完立刻蓋緊,收「含鹵素有機廢液」，不可與非含鹵素廢液混裝,有機溶劑 抽氣櫃 通風
+Trizol,TRIzol（酚＋硫氰酸胍）,trizol|trizol reagent|tri reagent|trizol 試劑,,,GHS05 腐蝕|GHS06 毒性|GHS08 健康危害,含酚，有毒且具腐蝕性；遇漂白水會產生有毒氣體,丁腈手套、實驗衣、護目鏡,在抽氣櫃內操作；廢液絕對不可與漂白水混合,收「含酚有機廢液」，與漂白水分開,有機溶劑 化學品濺潑 特殊化學物質
+GITC,硫氰酸胍,guanidine thiocyanate|gitc|硫氰酸胍|guanidinium thiocyanate,118.16,,GHS07 刺激|GHS05 腐蝕,吞食有害；刺激皮膚與眼睛；遇酸或漂白水會產生有毒氣體,手套、實驗衣、護目鏡,萃取管柱的 binding／wash buffer 常含此成分，廢液勿與漂白水混合,依實驗室規定收集化學廢液，勿與漂白水混合,化學品標示 廢液
+b-ME,β-巰基乙醇,β-mercaptoethanol|beta-mercaptoethanol|2-mercaptoethanol|b-me|bme|β-me|巰基乙醇,78.13,1.114,GHS06 毒性|GHS05 腐蝕|GHS08 健康危害|GHS09 環境危害,吞食、皮膚接觸有毒；強烈臭味；刺激眼睛,手套、實驗衣、護目鏡,在抽氣櫃內開瓶與分裝,收有機廢液，不可倒水槽,抽氣櫃 有機溶劑
+DTT,二硫蘇糖醇,dithiothreitol|dtt,154.25,,GHS07 刺激,吞食有害；刺激皮膚與眼睛,手套、實驗衣,配好分裝存 -20°C；溶液不穩定，現配現用,依實驗室規定收集化學廢液,化學品標示
+Acrylamide,丙烯醯胺,acrylamide|丙烯醯胺|acrylamide/bis|丙烯醯胺溶液,71.08,,GHS06 毒性|GHS08 健康危害,未聚合的單體是神經毒性物質，可能致癌、致突變,丁腈手套、實驗衣、護目鏡；秤粉時戴口罩,盡量買現成溶液，避免秤粉揚塵；未聚合前戴手套處理,未聚合的液體收化學廢液；已聚合的膠依實驗室規定處理,特殊化學物質 粉塵 防護手套
+TEMED,TEMED,tetramethylethylenediamine|temed,116.21,0.775,GHS02 易燃|GHS05 腐蝕|GHS07 刺激,易燃液體；造成皮膚灼傷與眼睛損傷；吸入有害,手套、實驗衣、護目鏡,在抽氣櫃內取用，取完蓋緊,收有機廢液,有機溶劑 易燃
+APS,過硫酸銨,ammonium persulfate|aps|過硫酸銨,228.20,,GHS03 氧化|GHS07 刺激|GHS08 健康危害,氧化劑；可能引起呼吸道與皮膚過敏,手套、實驗衣、護目鏡,10% APS 現配或分裝冷凍；遠離可燃物,依實驗室規定收集化學廢液,化學品貯存 氧化
+SDS,十二烷基硫酸鈉,sodium dodecyl sulfate|十二烷基硫酸鈉|sds,288.38,,GHS02 易燃|GHS07 刺激|GHS05 腐蝕,粉末刺激呼吸道，造成眼睛嚴重損傷；粉塵可燃,手套、口罩、護目鏡,在通風處輕輕秤，避免揚起粉塵,稀溶液依實驗室規定收集,粉塵作業
+NaOH,氫氧化鈉,sodium hydroxide|氫氧化鈉|苛性鈉|naoh,40.00,,GHS05 腐蝕,強鹼，造成嚴重皮膚灼傷與眼睛損傷；溶解時大量放熱,手套、護目鏡、實驗衣,慢慢加入水中（不要倒水進鹼），用耐熱容器,收「無機鹼性廢液」，或依規定中和,化學品濺潑 化學灼傷
+HCl,鹽酸,hydrochloric acid|鹽酸|hcl|濃鹽酸,36.46,1.18,GHS05 腐蝕|GHS07 刺激,強酸，造成嚴重灼傷；揮發的 HCl 氣體刺激呼吸道,手套、護目鏡、實驗衣,濃鹽酸在抽氣櫃內取用；稀釋時酸加入水,收「無機酸性廢液」，或依規定中和,化學品濺潑 抽氣櫃
+Acetic acid,冰醋酸,glacial acetic acid|acetic acid|冰醋酸|hoac,60.05,1.049,GHS02 易燃|GHS05 腐蝕,易燃液體；造成嚴重皮膚灼傷與眼睛損傷,手套、護目鏡、實驗衣,在抽氣櫃內取用（配 50X TAE 時會用到）,收酸性廢液，或依規定中和,有機溶劑 化學品濺潑
+Formaldehyde,甲醛（福馬林）,formaldehyde|formalin|福馬林|甲醛|pfa|paraformaldehyde|多聚甲醛,30.03,,GHS06 毒性|GHS05 腐蝕|GHS08 健康危害,吸入、皮膚接觸有毒；致癌物；造成皮膚過敏,丁腈手套、實驗衣、護目鏡,只在抽氣櫃內操作；PFA 粉末加熱溶解時特別注意蒸氣,收甲醛廢液，不可倒水槽,特殊化學物質 抽氣櫃
+DEPC,焦碳酸二乙酯,diethyl pyrocarbonate|depc|焦碳酸二乙酯,162.14,1.12,GHS07 刺激|GHS08 健康危害,吞食有害；刺激眼睛與呼吸道；疑似致癌,手套、實驗衣、護目鏡,在抽氣櫃內加；處理過的水要高壓滅菌分解 DEPC 才能用,依實驗室規定收集化學廢液,抽氣櫃 特殊化學物質
+Methanol,甲醇,methanol|甲醇|meoh,32.04,0.792,GHS02 易燃|GHS06 毒性|GHS08 健康危害,高度易燃；吞食、吸入、皮膚接觸有毒；損害視神經,手套、實驗衣、護目鏡,遠離火源；在通風處或抽氣櫃使用（Western transfer buffer 會用到）,收「非含鹵素有機廢液」,有機溶劑 易燃 通風
+Ethanol,乙醇,ethanol|乙醇|酒精|etoh|70% 酒精|75% 酒精,46.07,0.789,GHS02 易燃|GHS07 刺激,高度易燃液體；刺激眼睛,手套,遠離火源與酒精燈；大量使用時保持通風,少量依實驗室規定處理；大量收「非含鹵素有機廢液」,有機溶劑 易燃
+Isopropanol,異丙醇,isopropanol|isopropyl alcohol|2-propanol|異丙醇|ipa,60.10,0.786,GHS02 易燃|GHS07 刺激,高度易燃；刺激眼睛；可能引起昏睡,手套、實驗衣,遠離火源；在通風處使用,收「非含鹵素有機廢液」,有機溶劑 易燃
+DMSO,二甲基亞碸,dimethyl sulfoxide|dmso|二甲基亞碸,78.13,1.10,GHS07 刺激（多數 SDS 未分類）,會穿透皮膚並把溶在裡面的東西一起帶進體內,丁腈手套、實驗衣,溶有毒物時特別注意不要沾到皮膚,收有機廢液,有機溶劑 防護手套
+Sodium azide,疊氮化鈉,sodium azide|nan3|疊氮化鈉,65.01,,GHS06 毒性|GHS09 環境危害,吞食、皮膚接觸致命；遇酸產生劇毒氣體；與銅、鉛管線形成會爆炸的疊氮金屬鹽,手套、實驗衣、護目鏡,常作為抗體保存劑（0.02–0.1%）；秤粉要非常小心,絕對不可倒水槽；收毒性化學廢液,毒性化學物質 特殊化學物質
+Bleach,漂白水（次氯酸鈉）,bleach|sodium hypochlorite|漂白水|次氯酸鈉|naclo,74.44,,GHS05 腐蝕|GHS09 環境危害,腐蝕皮膚與眼睛；與酸或胍鹽類混合會產生有毒氣體,手套、護目鏡,用來消毒生物廢液；絕不可與酸、TRIzol、胍鹽廢液混合,依實驗室規定處理,化學品標示 毒性氣體
+Liquid nitrogen,液態氮,liquid nitrogen|液氮|ln2|液態氮,,,GHS04 高壓氣體（低溫液化氣體）,-196°C 造成凍傷；在密閉空間大量氣化會使人窒息,低溫手套、面罩或護目鏡、實驗衣,只在通風處使用；不可裝入密閉容器,不需收集，讓其在通風處自然氣化,高壓氣體 低溫 窒息
+Tris,Tris 鹼,tris base|tris|trizma|tris鹼|tris-base,121.14,,未分類（可能刺激眼睛）,一般危害低,手套,用 HCl 調 pH；Tris 的 pH 會隨溫度改變，請在使用溫度下調,依實驗室規定處理,化學品標示
+Tris-HCl,Tris 鹽酸鹽,tris-hcl|tris hcl|tris hydrochloride,157.60,,GHS07 刺激,刺激皮膚與眼睛,手套,配 buffer 時也可直接用 Tris-HCl 和 Tris base 混合調 pH,依實驗室規定處理,化學品標示
+EDTA,EDTA 二鈉鹽二水合物,na2edta·2h2o|na2edta|edta|edta disodium|edta二鈉|乙二胺四乙酸,372.24,,GHS07 刺激,吸入粉塵有害,手套,pH 低於約 8 時很難溶，要邊攪拌邊用 NaOH 調到 pH 8.0,依實驗室規定處理,化學品標示
+NaCl,氯化鈉,sodium chloride|食鹽|氯化鈉|nacl,58.44,,未分類,一般危害低,手套,配 5 M stock 時溶解較慢，可邊攪拌邊加,依實驗室規定處理,
+KCl,氯化鉀,potassium chloride|氯化鉀|kcl,74.55,,未分類,一般危害低,手套,—,依實驗室規定處理,
+MgCl2·6H2O,氯化鎂六水合物,mgcl2|氯化鎂|magnesium chloride|mgcl2·6h2o,203.30,,未分類,一般危害低,手套,這裡用六水合物 FW 203.30；無水 MgCl₂（95.21）數字要重算,依實驗室規定處理,
+CaCl2·2H2O,氯化鈣二水合物,cacl2|氯化鈣|calcium chloride|cacl2·2h2o,147.01,,GHS07 刺激,刺激眼睛；溶解會放熱,手套、護目鏡,這裡用二水合物 FW 147.01；無水 CaCl₂（110.98）數字要重算,依實驗室規定處理,化學品標示
+Glucose,葡萄糖,d-glucose|葡萄糖|glucose|dextrose,180.16,,未分類,一般危害低,手套,高壓滅菌可能焦糖化，常改用過濾滅菌,依實驗室規定處理,
+Glycine,甘胺酸,glycine|甘胺酸|甘氨酸,75.07,,未分類,一般危害低,手套,Western running／transfer buffer 會用到,依實驗室規定處理,
+Boric acid,硼酸,boric acid|硼酸,61.83,,GHS08 健康危害,可能損害生殖能力或胎兒,手套、口罩,配 TBE 時會用到；避免吸入粉塵,依實驗室規定收集化學廢液,特殊化學物質 粉塵
+IPTG,IPTG,isopropyl β-d-1-thiogalactopyranoside|iptg,238.30,,未分類,一般危害低,手套,配成 stock 後過濾滅菌、分裝存 -20°C,依實驗室規定處理,
+Ampicillin,安比西林鈉鹽,ampicillin|amp|ampicillin sodium|安比西林,371.39,,GHS08 健康危害,可能引起過敏或氣喘症狀（呼吸道致敏）,手套、口罩,秤粉時避免吸入；stock 過濾滅菌、分裝存 -20°C,含抗生素的培養基依生物廢棄物規定滅菌後丟棄,粉塵 化學品標示
+Kanamycin,康黴素硫酸鹽,kanamycin|kan|kanamycin sulfate|康黴素,582.58,,GHS08 健康危害,可能損害胎兒,手套、口罩,stock 過濾滅菌、分裝存 -20°C,含抗生素的培養基依生物廢棄物規定滅菌後丟棄,化學品標示
+Agarose,瓊脂糖,agarose|瓊脂糖,,,未分類,一般危害低；加熱融膠時小心燙傷與突沸,耐熱手套、護目鏡,微波融膠時瓶蓋要鬆開，中途拿出搖勻,沒加染劑的膠可丟一般垃圾；有染劑的依染劑規定,加熱設備 灼傷

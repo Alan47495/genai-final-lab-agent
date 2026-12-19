@@ -1,0 +1,420 @@
+{
+  "model": "groq:openai/gpt-oss-20b",
+  "summary": {
+    "n": 20,
+    "pure_llm_correct": 19,
+    "agent_correct": 18,
+    "pure_parse_note": null,
+    "agent_parse_note": "整段 JSON 不合法，逐題撿回 18 題"
+  },
+  "rows": [
+    {
+      "id": 1,
+      "question": "配 250 mL 0.5 M EDTA（Na2EDTA·2H2O，FW 372.24）要秤幾 g？",
+      "answer": 46.53,
+      "unit": "g",
+      "formula": "0.5×0.25×372.24",
+      "pure_llm": 46.53,
+      "pure_ok": true,
+      "tool": "molarity_mass",
+      "arguments": {
+        "reagent": "EDTA",
+        "concentration": 0.5,
+        "conc_unit": "M",
+        "volume": 250,
+        "volume_unit": "mL"
+      },
+      "agent": 46.53,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 2,
+      "question": "配 100 mL 150 mM NaCl 要秤幾 g？",
+      "answer": 0.8766,
+      "unit": "g",
+      "formula": "0.15×0.1×58.44",
+      "pure_llm": 0.8766,
+      "pure_ok": true,
+      "tool": "molarity_mass",
+      "arguments": {
+        "reagent": "NaCl",
+        "concentration": 150,
+        "conc_unit": "mM",
+        "volume": 100,
+        "volume_unit": "mL"
+      },
+      "agent": 0.8766,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 3,
+      "question": "配 1 L 1 M Tris base 要秤幾 g？",
+      "answer": 121.14,
+      "unit": "g",
+      "formula": "1×1×121.14",
+      "pure_llm": 121.14,
+      "pure_ok": true,
+      "tool": "molarity_mass",
+      "arguments": {
+        "reagent": "Tris base",
+        "concentration": 1,
+        "conc_unit": "M",
+        "volume": 1000,
+        "volume_unit": "mL"
+      },
+      "agent": 121.1,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 4,
+      "question": "配 350 mL 12.5 mM MgCl2（用 MgCl2·6H2O）要秤幾 g？",
+      "answer": 0.8894,
+      "unit": "g",
+      "formula": "0.0125×0.35×203.30",
+      "pure_llm": 0.889,
+      "pure_ok": true,
+      "tool": "molarity_mass",
+      "arguments": {
+        "reagent": "MgCl2·6H2O",
+        "concentration": 12.5,
+        "conc_unit": "mM",
+        "volume": 350,
+        "volume_unit": "mL"
+      },
+      "agent": 0.8894,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 5,
+      "question": "配 200 mL 0.1 M CaCl2（用 CaCl2·2H2O）要秤幾 g？",
+      "answer": 2.94,
+      "unit": "g",
+      "formula": "0.1×0.2×147.01",
+      "pure_llm": 2.9396,
+      "pure_ok": true,
+      "tool": "molarity_mass",
+      "arguments": {
+        "reagent": "CaCl2·2H2O",
+        "concentration": 0.1,
+        "conc_unit": "M",
+        "volume": 200,
+        "volume_unit": "mL"
+      },
+      "agent": 2.94,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 6,
+      "question": "配 50 mL 1% (w/v) agarose 膠要秤幾 g agarose？",
+      "answer": 0.5,
+      "unit": "g",
+      "formula": "1/100×50",
+      "pure_llm": 0.5,
+      "pure_ok": true,
+      "tool": "molarity_mass",
+      "arguments": {
+        "reagent": "agarose",
+        "concentration": 1,
+        "conc_unit": "%",
+        "volume": 50,
+        "volume_unit": "mL"
+      },
+      "agent": 0.5,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 7,
+      "question": "配 120 mL 1.5% (w/v) agarose 膠要秤幾 g agarose？",
+      "answer": 1.8,
+      "unit": "g",
+      "formula": "1.5/100×120",
+      "pure_llm": 1.8,
+      "pure_ok": true,
+      "tool": "molarity_mass",
+      "arguments": {
+        "reagent": "agarose",
+        "concentration": 1.5,
+        "conc_unit": "%",
+        "volume": 120,
+        "volume_unit": "mL"
+      },
+      "agent": 1.8,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 8,
+      "question": "配 10 mL 100 mM IPTG 要秤幾 g？",
+      "answer": 0.2383,
+      "unit": "g",
+      "formula": "0.1×0.01×238.30",
+      "pure_llm": 0.2383,
+      "pure_ok": true,
+      "tool": "molarity_mass",
+      "arguments": {
+        "reagent": "IPTG",
+        "concentration": 100,
+        "conc_unit": "mM",
+        "volume": 10,
+        "volume_unit": "mL"
+      },
+      "agent": 0.2383,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 9,
+      "question": "配 500 mL 10% (w/v) SDS 要秤幾 g？",
+      "answer": 50,
+      "unit": "g",
+      "formula": "10/100×500",
+      "pure_llm": 50,
+      "pure_ok": true,
+      "tool": "molarity_mass",
+      "arguments": {
+        "reagent": "SDS",
+        "concentration": 10,
+        "conc_unit": "%",
+        "volume": 500,
+        "volume_unit": "mL"
+      },
+      "agent": 50.0,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 10,
+      "question": "配 1 L 25 mM Tris + 192 mM glycine 的 running buffer，glycine 要秤幾 g？",
+      "answer": 14.41,
+      "unit": "g",
+      "formula": "0.192×1×75.07",
+      "pure_llm": 14.42,
+      "pure_ok": true,
+      "tool": "molarity_mass",
+      "arguments": {
+        "reagent": "glycine",
+        "concentration": 192,
+        "conc_unit": "mM",
+        "volume": 1000,
+        "volume_unit": "mL"
+      },
+      "agent": 14.41,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 11,
+      "question": "50X TAE 稀釋成 1X、總量 500 mL，要取幾 mL 50X TAE？",
+      "answer": 10,
+      "unit": "mL",
+      "formula": "500/50",
+      "pure_llm": 10,
+      "pure_ok": true,
+      "tool": "dilution",
+      "arguments": {
+        "stock_conc": 50,
+        "stock_unit": "X",
+        "final_conc": 1,
+        "final_unit": "X",
+        "final_volume": 500,
+        "volume_unit": "mL"
+      },
+      "agent": 10.0,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 12,
+      "question": "10X PBS 稀釋成 1X、總量 2 L，要取幾 mL 10X PBS？",
+      "answer": 200,
+      "unit": "mL",
+      "formula": "2000/10",
+      "pure_llm": 200,
+      "pure_ok": true,
+      "tool": null,
+      "arguments": {},
+      "agent": null,
+      "agent_ok": false,
+      "tool_error": "這題的 JSON 格式壞掉，沒有可執行的工具請求"
+    },
+    {
+      "id": 13,
+      "question": "95% 酒精稀釋成 70%、總量 100 mL，要取幾 mL 95% 酒精？",
+      "answer": 73.68,
+      "unit": "mL",
+      "formula": "70×100/95",
+      "pure_llm": 74,
+      "pure_ok": true,
+      "tool": "dilution",
+      "arguments": {
+        "stock_conc": 95,
+        "stock_unit": "%",
+        "final_conc": 70,
+        "final_unit": "%",
+        "final_volume": 100,
+        "volume_unit": "mL"
+      },
+      "agent": 73.68,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 14,
+      "question": "5 M NaCl 稀釋成 150 mM、總量 100 mL，要取幾 mL 5 M NaCl？",
+      "answer": 3,
+      "unit": "mL",
+      "formula": "0.15×100/5",
+      "pure_llm": 3,
+      "pure_ok": true,
+      "tool": "dilution",
+      "arguments": {
+        "stock_conc": 5,
+        "stock_unit": "M",
+        "final_conc": 0.15,
+        "final_unit": "M",
+        "final_volume": 100,
+        "volume_unit": "mL"
+      },
+      "agent": 3.0,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 15,
+      "question": "100 µM primer stock 稀釋成 10 µM、總量 50 µL，要取幾 µL stock？",
+      "answer": 5,
+      "unit": "uL",
+      "formula": "10×50/100",
+      "pure_llm": 5,
+      "pure_ok": true,
+      "tool": "dilution",
+      "arguments": {
+        "stock_conc": 100,
+        "stock_unit": "µM",
+        "final_conc": 10,
+        "final_unit": "µM",
+        "final_volume": 50,
+        "volume_unit": "µL"
+      },
+      "agent": 5.0,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 16,
+      "question": "質體 250 ng/µL 稀釋成 10 ng/µL、總量 20 µL，要取幾 µL 質體？",
+      "answer": 0.8,
+      "unit": "uL",
+      "formula": "10×20/250",
+      "pure_llm": 0.8,
+      "pure_ok": true,
+      "tool": "dilution",
+      "arguments": {
+        "stock_conc": 250,
+        "stock_unit": "ng/µL",
+        "final_conc": 10,
+        "final_unit": "ng/µL",
+        "final_volume": 20,
+        "volume_unit": "µL"
+      },
+      "agent": 0.8,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 17,
+      "question": "12 管 PCR，每管 25 µL，用 2X master mix，多配 1 份（n+1），2X mix 總共要加幾 µL？",
+      "answer": 162.5,
+      "unit": "uL",
+      "formula": "12.5×13",
+      "pure_llm": 162.5,
+      "pure_ok": true,
+      "tool": "master_mix",
+      "arguments": {
+        "reactions": 12,
+        "reaction_volume_ul": 25,
+        "components": [
+          {
+            "name": "2X master mix",
+            "stock": 2,
+            "final": 1
+          }
+        ]
+      },
+      "agent": 162.5,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 18,
+      "question": "8 管 qPCR，每管 20 µL，primer 10 µM 終濃度 0.5 µM，多配 1 份，forward primer 總共要加幾 µL？",
+      "answer": 9,
+      "unit": "uL",
+      "formula": "20×0.5/10×9",
+      "pure_llm": 8,
+      "pure_ok": false,
+      "tool": "master_mix",
+      "arguments": {
+        "reactions": 8,
+        "reaction_volume_ul": 20,
+        "components": [
+          {
+            "name": "forward primer",
+            "stock": 10,
+            "final": 0.5
+          },
+          {
+            "name": "reverse primer",
+            "stock": 10,
+            "final": 0.5
+          }
+        ]
+      },
+      "agent": 9.0,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 19,
+      "question": "離心機轉子半徑 8.5 cm，13,000 rpm 約等於幾 × g？",
+      "answer": 16060,
+      "unit": "g-force",
+      "formula": "1.118e-5×8.5×13000²",
+      "pure_llm": 16100,
+      "pure_ok": true,
+      "tool": "rpm_to_g",
+      "arguments": {
+        "value": 13000,
+        "radius_cm": 8.5,
+        "mode": "rpm_to_g"
+      },
+      "agent": 16060.0,
+      "agent_ok": true,
+      "tool_error": null
+    },
+    {
+      "id": 20,
+      "question": "離心機轉子半徑 7 cm，要達到 12,000 × g 需要幾 rpm？",
+      "answer": 12380,
+      "unit": "rpm",
+      "formula": "√(12000/(1.118e-5×7))",
+      "pure_llm": 12380,
+      "pure_ok": true,
+      "tool": null,
+      "arguments": {},
+      "agent": null,
+      "agent_ok": false,
+      "tool_error": "這題的 JSON 格式壞掉，沒有可執行的工具請求"
+    }
+  ],
+  "raw": {
+    "pure_raw": "{\"answers\":[{\"id\":1,\"value\":46.53,\"unit\":\"g\"},{\"id\":2,\"value\":0.8766,\"unit\":\"g\"},{\"id\":3,\"value\":121.14,\"unit\":\"g\"},{\"id\":4,\"value\":0.889,\"unit\":\"g\"},{\"id\":5,\"value\":2.9396,\"unit\":\"g\"},{\"id\":6,\"value\":0.5,\"unit\":\"g\"},{\"id\":7,\"value\":1.8,\"unit\":\"g\"},{\"id\":8,\"value\":0.2383,\"unit\":\"g\"},{\"id\":9,\"value\":50,\"unit\":\"g\"},{\"id\":10,\"value\":14.42,\"unit\":\"g\"},{\"id\":11,\"value\":10,\"unit\":\"mL\"},{\"id\":12,\"value\":200,\"unit\":\"mL\"},{\"id\":13,\"value\":74,\"unit\":\"mL\"},{\"id\":14,\"value\":3,\"unit\":\"mL\"},{\"id\":15,\"value\":5,\"unit\":\"µL\"},{\"id\":16,\"value\":0.8,\"unit\":\"µL\"},{\"id\":17,\"value\":162.5,\"unit\":\"µL\"},{\"id\":18,\"value\":8,\"unit\":\"µL\"},{\"id\":19,\"value\":16100,\"unit\":\"g-force\"},{\"id\":20,\"value\":12380,\"unit\":\"rpm\"}]}",
+    "route_raw": "{\"calls\":[{\"id\":1,\"tool\":\"molarity_mass\",\"arguments\":{\"reagent\":\"EDTA\",\"concentration\":0.5,\"conc_unit\":\"M\",\"volume\":250,\"volume_unit\":\"mL\"}},{\"id\":2,\"tool\":\"molarity_mass\",\"arguments\":{\"reagent\":\"NaCl\",\"concentration\":150,\"conc_unit\":\"mM\",\"volume\":100,\"volume_unit\":\"mL\"}},{\"id\":3,\"tool\":\"molarity_mass\",\"arguments\":{\"reagent\":\"Tris base\",\"concentration\":1,\"conc_unit\":\"M\",\"volume\":1000,\"volume_unit\":\"mL\"}},{\"id\":4,\"tool\":\"molarity_mass\",\"arguments\":{\"reagent\":\"MgCl2·6H2O\",\"concentration\":12.5,\"conc_unit\":\"mM\",\"volume\":350,\"volume_unit\":\"mL\"}},{\"id\":5,\"tool\":\"molarity_mass\",\"arguments\":{\"reagent\":\"CaCl2·2H2O\",\"concentration\":0.1,\"conc_unit\":\"M\",\"volume\":200,\"volume_unit\":\"mL\"}},{\"id\":6,\"tool\":\"molarity_mass\",\"arguments\":{\"reagent\":\"agarose\",\"concentration\":1,\"conc_unit\":\"%\",\"volume\":50,\"volume_unit\":\"mL\"}},{\"id\":7,\"tool\":\"molarity_mass\",\"arguments\":{\"reagent\":\"agarose\",\"concentration\":1.5,\"conc_unit\":\"%\",\"volume\":120,\"volume_unit\":\"mL\"}},{\"id\":8,\"tool\":\"molarity_mass\",\"arguments\":{\"reagent\":\"IPTG\",\"concentration\":100,\"conc_unit\":\"mM\",\"volume\":10,\"volume_unit\":\"mL\"}},{\"id\":9,\"tool\":\"molarity_mass\",\"arguments\":{\"reagent\":\"SDS\",\"concentration\":10,\"conc_unit\":\"%\",\"volume\":500,\"volume_unit\":\"mL\"}},{\"id\":10,\"tool\":\"molarity_mass\",\"arguments\":{\"reagent\":\"glycine\",\"concentration\":192,\"conc_unit\":\"mM\",\"volume\":1000,\"volume_unit\":\"mL\"}},{\"id\":11,\"tool\":\"dilution\",\"arguments\":{\"stock_conc\":50,\"stock_unit\":\"X\",\"final_conc\":1,\"final_unit\":\"X\",\"final_volume\":500,\"volume_unit\":\"mL\"}},\"id\":12,\"tool\":\"dilution\",\"arguments\":{\"stock_conc\":10,\"stock_unit\":\"X\",\"final_conc\":1,\"final_unit\":\"X\",\"final_volume\":2000,\"volume_unit\":\"mL\"}},{\"id\":13,\"tool\":\"dilution\",\"arguments\":{\"stock_conc\":95,\"stock_unit\":\"%\",\"final_conc\":70,\"final_unit\":\"%\",\"final_volume\":100,\"volume_unit\":\"mL\"}},{\"id\":14,\"tool\":\"dilution\",\"arguments\":{\"stock_conc\":5,\"stock_unit\":\"M\",\"final_conc\":0.15,\"final_unit\":\"M\",\"final_volume\":100,\"volume_unit\":\"mL\"}},{\"id\":15,\"tool\":\"dilution\",\"arguments\":{\"stock_conc\":100,\"stock_unit\":\"µM\",\"final_conc\":10,\"final_unit\":\"µM\",\"final_volume\":50,\"volume_unit\":\"µL\"}},{\"id\":16,\"tool\":\"dilution\",\"arguments\":{\"stock_conc\":250,\"stock_unit\":\"ng/µL\",\"final_conc\":10,\"final_unit\":\"ng/µL\",\"final_volume\":20,\"volume_unit\":\"µL\"}},{\"id\":17,\"tool\":\"master_mix\",\"arguments\":{\"reactions\":12,\"reaction_volume_ul\":25,\"components\":[{\"name\":\"2X master mix\",\"stock\":2,\"final\":1}]}},{\"id\":18,\"tool\":\"master_mix\",\"arguments\":{\"reactions\":8,\"reaction_volume_ul\":20,\"components\":[{\"name\":\"forward primer\",\"stock\":10,\"final\":0.5},{\"name\":\"reverse primer\",\"stock\":10,\"final\":0.5}]}},{\"id\":19,\"tool\":\"rpm_to_g\",\"arguments\":{\"value\":13000,\"radius_cm\":8.5,\"mode\":\"rpm_to_g\"}},\"id\":20,\"tool\":\"rpm_to_g\",\"arguments\":{\"value\":12000,\"radius_cm\":7,\"mode\":\"g_to_rpm\"}}]}"
+  }
+}

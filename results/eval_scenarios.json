@@ -1,0 +1,145 @@
+[
+  {
+    "scenario": "miniprep",
+    "scope": "ok",
+    "tools": 10,
+    "llm_calls": 5,
+    "revisions": 1,
+    "retrieved": [
+      "doc_013",
+      "doc_014",
+      "doc_017",
+      "doc_033"
+    ],
+    "cited": [
+      "doc_013",
+      "doc_033"
+    ],
+    "fabricated_citations": [],
+    "hazards": [
+      "NaOH",
+      "SDS"
+    ],
+    "python_issues_first": 0,
+    "python_issues_final": 0,
+    "python_issues_first_detail": [],
+    "python_issues_final_detail": [],
+    "llm_must": 2,
+    "llm_should": 2,
+    "seconds": 110.1,
+    "status": "完成：工具 10 次、模型 5 次、審稿 2 輪、修改 1 次。"
+  },
+  {
+    "scenario": "pcr",
+    "scope": "ok",
+    "tools": 9,
+    "llm_calls": 5,
+    "revisions": 1,
+    "retrieved": [
+      "doc_013",
+      "doc_014",
+      "doc_017",
+      "doc_033"
+    ],
+    "cited": [
+      "doc_013",
+      "doc_014",
+      "doc_017",
+      "doc_033"
+    ],
+    "fabricated_citations": [],
+    "hazards": [],
+    "python_issues_first": 0,
+    "python_issues_final": 0,
+    "python_issues_first_detail": [],
+    "python_issues_final_detail": [],
+    "llm_must": 4,
+    "llm_should": 1,
+    "seconds": 152.1,
+    "status": "完成：工具 9 次、模型 5 次、審稿 2 輪、修改 1 次。"
+  },
+  {
+    "scenario": "refuse",
+    "scope": "refuse",
+    "status": "規劃員判斷：refuse，未執行工具。"
+  },
+  {
+    "scenario": "trizol",
+    "scope": "ok",
+    "tools": 10,
+    "llm_calls": 5,
+    "revisions": 1,
+    "retrieved": [
+      "doc_013",
+      "doc_014",
+      "doc_017",
+      "doc_033"
+    ],
+    "cited": [
+      "doc_013",
+      "doc_014"
+    ],
+    "fabricated_citations": [],
+    "hazards": [
+      "Chloroform",
+      "DEPC",
+      "Ethanol",
+      "Isopropanol",
+      "Trizol"
+    ],
+    "python_issues_first": 4,
+    "python_issues_final": 0,
+    "python_issues_first_detail": [
+      "③ 安全注意沒有寫到 DEPC（焦碳酸二乙酯）的危害與防護具",
+      "④ 廢液處理沒有寫到 DEPC（焦碳酸二乙酯）怎麼丟",
+      "③ 安全注意沒有寫到 Ethanol（乙醇）的危害與防護具",
+      "④ 廢液處理沒有寫到 Ethanol（乙醇）怎麼丟"
+    ],
+    "python_issues_final_detail": [],
+    "llm_must": 4,
+    "llm_should": 1,
+    "seconds": 153.8,
+    "status": "完成：工具 10 次、模型 5 次、審稿 2 輪、修改 1 次。"
+  },
+  {
+    "scenario": "western",
+    "scope": "ok",
+    "tools": 11,
+    "llm_calls": 5,
+    "revisions": 1,
+    "retrieved": [
+      "doc_013",
+      "doc_014",
+      "doc_017",
+      "doc_033"
+    ],
+    "cited": [
+      "doc_013",
+      "doc_014",
+      "doc_017",
+      "doc_033"
+    ],
+    "fabricated_citations": [],
+    "hazards": [
+      "APS",
+      "Acrylamide",
+      "HCl",
+      "Methanol",
+      "SDS",
+      "TEMED"
+    ],
+    "python_issues_first": 4,
+    "python_issues_final": 0,
+    "python_issues_first_detail": [
+      "③ 安全注意沒有寫到 Acrylamide（丙烯醯胺）的危害與防護具",
+      "④ 廢液處理沒有寫到 Acrylamide（丙烯醯胺）怎麼丟",
+      "③ 安全注意沒有寫到 HCl（鹽酸）的危害與防護具",
+      "④ 廢液處理沒有寫到 HCl（鹽酸）怎麼丟"
+    ],
+    "python_issues_final_detail": [],
+    "llm_must": 2,
+    "llm_should": 3,
+    "seconds": 119.6,
+    "status": "完成：工具 11 次、模型 5 次、審稿 2 輪、修改 1 次。"
+  }
+]

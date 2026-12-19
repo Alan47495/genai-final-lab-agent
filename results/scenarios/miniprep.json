@@ -1,0 +1,482 @@
+{
+  "request": "明天要做質體小量萃取，6 管菌液，之後要跑 1% agarose 膠確認",
+  "plan": {
+    "scope": "ok",
+    "scope_reason": "",
+    "experiment": "質體小量萃取與 1% Agarose 電泳",
+    "summary": "從 6 管菌液萃取質體，並以 1% agarose 膠檢測",
+    "reagents": [
+      "質體萃取 Kit（含 P1、P2（NaOH、SDS）、P3（醋酸鉀）緩衝液）",
+      "1% agarose（琼脂糖）",
+      "TAE 1X 緩衝液（由 50X TAE 稀釋）",
+      "DNA Ladder",
+      "Loading dye"
+    ],
+    "equipment": [
+      "微量離心機",
+      "離心管（1.5 mL）",
+      "水浴或熱板",
+      "電泳槽與電源",
+      "凝膠成型槽與梳子",
+      "移液器與吸頭"
+    ],
+    "protocol": [
+      "收集 6 管菌液，離心 4,000 × g 5 分鐘，去除上清",
+      "加入 P1 懸浮緩衝液，輕輕混勻 30 秒",
+      "加入 P2 裂解緩衝液，輕翻 4–6 次，不超過 5 分鐘",
+      "加入 P3 中和緩衝液，輕翻 4–6 次，室溫 5 分鐘",
+      "離心 12,000 × g 10 分鐘，收集上清作為質體 DNA",
+      "配製 1% agarose 膠：稱取琼脂糖，加入 1× TAE 緩衝液，加熱至完全溶解，冷卻至約 50 °C 後加入 loading dye，倒入凝膠模具，插入梳子，凝固 20 分鐘",
+      "將質體樣品與 DNA Ladder 加 loading dye，於電泳槽中加 1× TAE 緩衝液至覆蓋凝膠，電泳 80 V 45 分鐘",
+      "染色（若使用含染料的凝膠則省略）並在 UV 成像系統觀察"
+    ],
+    "steps": [
+      {
+        "id": 1,
+        "title": "列出試劑與器材",
+        "kind": "list",
+        "needs_tools": false
+      },
+      {
+        "id": 2,
+        "title": "計算配方：1% agarose 膠與 1× TAE 緩衝液稀釋",
+        "kind": "calculate",
+        "needs_tools": true
+      },
+      {
+        "id": 3,
+        "title": "查危害化學品與安全守則：NaOH、SDS、醋酸鉀、TAE、琼脂糖",
+        "kind": "safety",
+        "needs_tools": true
+      },
+      {
+        "id": 4,
+        "title": "排時間表（標出可暫停、過夜、保存溫度）",
+        "kind": "schedule",
+        "needs_tools": false
+      },
+      {
+        "id": 5,
+        "title": "整理實驗當日準備單",
+        "kind": "write",
+        "needs_tools": false
+      }
+    ],
+    "assumptions": [
+      "假設每管菌液最終質體回收體積 50 µL",
+      "假設 1× TAE 緩衝液需求 500 mL 用於電泳",
+      "假設使用標準商業質體萃取 Kit，緩衝液已預配"
+    ],
+    "questions": [
+      "每管菌液的體積是多少？",
+      "是否需要對質體進行酶切或其他後續處理？",
+      "電泳是否需要使用特定的染色劑（如 SYBR Safe）？"
+    ]
+  },
+  "plan_raw": "{\n  \"scope\": \"ok\",\n  \"scope_reason\": \"\",\n  \"experiment\": \"質體小量萃取與 1% Agarose 電泳\",\n  \"summary\": \"從 6 管菌液萃取質體，並以 1% agarose 膠檢測\",\n  \"reagents\": [\n    \"質體萃取 Kit（含 P1、P2（NaOH、SDS）、P3（醋酸鉀）緩衝液）\",\n    \"1% agarose（琼脂糖）\",\n    \"TAE 1X 緩衝液（由 50X TAE 稀釋）\",\n    \"DNA Ladder\",\n    \"Loading dye\"\n  ],\n  \"equipment\": [\n    \"微量離心機\",\n    \"離心管（1.5 mL）\",\n    \"水浴或熱板\",\n    \"電泳槽與電源\",\n    \"凝膠成型槽與梳子\",\n    \"移液器與吸頭\"\n  ],\n  \"protocol\": [\n    \"收集 6 管菌液，離心 4,000 × g 5 分鐘，去除上清\",\n    \"加入 P1 懸浮緩衝液，輕輕混勻 30 秒\",\n    \"加入 P2 裂解緩衝液，輕翻 4–6 次，不超過 5 分鐘\",\n    \"加入 P3 中和緩衝液，輕翻 4–6 次，室溫 5 分鐘\",\n    \"離心 12,000 × g 10 分鐘，收集上清作為質體 DNA\",\n    \"配製 1% agarose 膠：稱取琼脂糖，加入 1× TAE 緩衝液，加熱至完全溶解，冷卻至約 50 °C 後加入 loading dye，倒入凝膠模具，插入梳子，凝固 20 分鐘\",\n    \"將質體樣品與 DNA Ladder 加 loading dye，於電泳槽中加 1× TAE 緩衝液至覆蓋凝膠，電泳 80 V 45 分鐘\",\n    \"染色（若使用含染料的凝膠則省略）並在 UV 成像系統觀察\"\n  ],\n  \"steps\": [\n    {\"id\": 1, \"title\": \"列出試劑與器材\", \"kind\": \"list\", \"needs_tools\": false},\n    {\"id\": 2, \"title\": \"計算配方：1% agarose 膠與 1× TAE 緩衝液稀釋\", \"kind\": \"calculate\", \"needs_tools\": true},\n    {\"id\": 3, \"title\": \"查危害化學品與安全守則：NaOH、SDS、醋酸鉀、TAE、琼脂糖\", \"kind\": \"safety\", \"needs_tools\": true},\n    {\"id\": 4, \"title\": \"排時間表（標出可暫停、過夜、保存溫度）\", \"kind\": \"schedule\", \"needs_tools\": false},\n    {\"id\": 5, \"title\": \"整理實驗當日準備單\", \"kind\": \"write\", \"needs_tools\": false}\n  ],\n  \"assumptions\": [\n    \"假設每管菌液最終質體回收體積 50 µL\",\n    \"假設 1× TAE 緩衝液需求 500 mL 用於電泳\",\n    \"假設使用標準商業質體萃取 Kit，緩衝液已預配\"\n  ],\n  \"questions\": [\n    \"每管菌液的體積是多少？\",\n    \"是否需要對質體進行酶切或其他後續處理？\",\n    \"電泳是否需要使用特定的染色劑（如 SYBR Safe）？\"\n  ]\n}",
+  "executor_raw": "{\n  \"step_calls\": [\n    {\n      \"step\": 2,\n      \"calls\": [\n        {\n          \"tool\": \"dilution\",\n          \"arguments\": {\n            \"stock_conc\": 50,\n            \"stock_unit\": \"X\",\n            \"final_conc\": 1,\n            \"final_unit\": \"X\",\n            \"final_volume\": 500,\n            \"volume_unit\": \"mL\"\n          }\n        },\n        {\n          \"tool\": \"molarity_mass\",\n          \"arguments\": {\n            \"reagent\": \"agarose\",\n            \"concentration\": 1,\n            \"conc_unit\": \"%\",\n            \"volume\": 500,\n            \"volume_unit\": \"mL\"\n          }\n        }\n      ]\n    },\n    {\n      \"step\": 3,\n      \"calls\": [\n        {\n          \"tool\": \"chem_hazard\",\n          \"arguments\": {\n            \"name\": \"NaOH\"\n          }\n        },\n        {\n          \"tool\": \"chem_hazard\",\n          \"arguments\": {\n            \"name\": \"SDS\"\n          }\n        },\n        {\n          \"tool\": \"chem_hazard\",\n          \"arguments\": {\n            \"name\": \"醋酸鉀\"\n          }\n        },\n        {\n          \"tool\": \"chem_hazard\",\n          \"arguments\": {\n            \"name\": \"TAE\"\n          }\n        },\n        {\n          \"tool\": \"chem_hazard\",\n          \"arguments\": {\n            \"name\": \"琼脂糖\"\n          }\n        },\n        {\n          \"tool\": \"search_rules\",\n          \"arguments\": {\n            \"query\": \"化學品濺潑 防護具\",\n            \"top_k\": 2\n          }\n        },\n        {\n          \"tool\": \"search_rules\",\n          \"arguments\": {\n            \"query\": \"有機溶劑 抽氣櫃\",\n            \"top_k\": 2\n          }\n        }\n      ]\n    }\n  ]\n}",
+  "executor_fallback": false,
+  "calls": [
+    {
+      "step": 2,
+      "source": "executor",
+      "tool": "dilution",
+      "arguments": {
+        "stock_conc": 50,
+        "stock_unit": "X",
+        "final_conc": 1,
+        "final_unit": "X",
+        "final_volume": 500,
+        "volume_unit": "mL"
+      },
+      "result": {
+        "ok": true,
+        "dilution_fold": "50",
+        "formula_used": "V1 = 1 X × 500 mL ÷ 50 X = 10 mL",
+        "stock_volume": "10 mL",
+        "diluent_volume": "490 mL",
+        "final_volume": "500 mL",
+        "summary": "取 10 mL stock（50 X）+ 490 mL 溶劑 → 500 mL、1 X",
+        "warnings": [],
+        "key_numbers": [
+          "10",
+          "490"
+        ]
+      }
+    },
+    {
+      "step": 2,
+      "source": "executor",
+      "tool": "molarity_mass",
+      "arguments": {
+        "reagent": "agarose",
+        "concentration": 1,
+        "conc_unit": "%",
+        "volume": 500,
+        "volume_unit": "mL"
+      },
+      "result": {
+        "ok": true,
+        "reagent": "Agarose",
+        "target": "1 %、500 mL",
+        "formula_used": "1% (w/v) × 500 mL ÷ 100 = 5 g",
+        "weigh": "5 g",
+        "solvent": "1X 電泳 buffer（TAE／TBE）",
+        "summary": "Agarose：秤 5 g，用1X 電泳 buffer（TAE／TBE）定量到 500 mL",
+        "steps": [
+          "秤 5 g Agarose",
+          "先加約 400 mL 1X 電泳 buffer（TAE／TBE）溶解（要調 pH 在這步調）",
+          "用1X 電泳 buffer（TAE／TBE）定量到 500 mL"
+        ],
+        "note": "這裡把 % 當作 w/v（g/100 mL）；液體試劑的 % v/v 請改用稀釋計算。",
+        "key_numbers": [
+          "5"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "chem_hazard",
+      "arguments": {
+        "name": "NaOH"
+      },
+      "result": {
+        "ok": true,
+        "chemical": "NaOH",
+        "name_zh": "氫氧化鈉",
+        "ghs": [
+          "GHS05 腐蝕"
+        ],
+        "hazardous": true,
+        "hazard": "強鹼，造成嚴重皮膚灼傷與眼睛損傷；溶解時大量放熱",
+        "ppe": "手套、護目鏡、實驗衣",
+        "handling": "慢慢加入水中（不要倒水進鹼），用耐熱容器",
+        "waste": "收「無機鹼性廢液」，或依規定中和",
+        "rule_query": "化學品濺潑 化學灼傷",
+        "source_note": "自建教學用表，實際以試劑原廠 SDS 為準",
+        "key_numbers": []
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "chem_hazard",
+      "arguments": {
+        "name": "SDS"
+      },
+      "result": {
+        "ok": true,
+        "chemical": "SDS",
+        "name_zh": "十二烷基硫酸鈉",
+        "ghs": [
+          "GHS02 易燃",
+          "GHS07 刺激",
+          "GHS05 腐蝕"
+        ],
+        "hazardous": true,
+        "hazard": "粉末刺激呼吸道，造成眼睛嚴重損傷；粉塵可燃",
+        "ppe": "手套、口罩、護目鏡",
+        "handling": "在通風處輕輕秤，避免揚起粉塵",
+        "waste": "稀溶液依實驗室規定收集",
+        "rule_query": "粉塵作業",
+        "source_note": "自建教學用表，實際以試劑原廠 SDS 為準",
+        "key_numbers": []
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "chem_hazard",
+      "arguments": {
+        "name": "醋酸鉀"
+      },
+      "result": {
+        "ok": false,
+        "error": "自建化學品表裡沒有「醋酸鉀」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+        "known_chemicals": [
+          "EtBr",
+          "DNA stain",
+          "Phenol",
+          "Chloroform",
+          "Trizol",
+          "GITC",
+          "b-ME",
+          "DTT",
+          "Acrylamide",
+          "TEMED",
+          "APS",
+          "SDS",
+          "NaOH",
+          "HCl",
+          "Acetic acid",
+          "Formaldehyde",
+          "DEPC",
+          "Methanol",
+          "Ethanol",
+          "Isopropanol",
+          "DMSO",
+          "Sodium azide",
+          "Bleach",
+          "Liquid nitrogen",
+          "Tris",
+          "Tris-HCl",
+          "EDTA",
+          "NaCl",
+          "KCl",
+          "MgCl2·6H2O",
+          "CaCl2·2H2O",
+          "Glucose",
+          "Glycine",
+          "Boric acid",
+          "IPTG",
+          "Ampicillin",
+          "Kanamycin",
+          "Agarose"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "chem_hazard",
+      "arguments": {
+        "name": "TAE"
+      },
+      "result": {
+        "ok": false,
+        "error": "自建化學品表裡沒有「TAE」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+        "known_chemicals": [
+          "EtBr",
+          "DNA stain",
+          "Phenol",
+          "Chloroform",
+          "Trizol",
+          "GITC",
+          "b-ME",
+          "DTT",
+          "Acrylamide",
+          "TEMED",
+          "APS",
+          "SDS",
+          "NaOH",
+          "HCl",
+          "Acetic acid",
+          "Formaldehyde",
+          "DEPC",
+          "Methanol",
+          "Ethanol",
+          "Isopropanol",
+          "DMSO",
+          "Sodium azide",
+          "Bleach",
+          "Liquid nitrogen",
+          "Tris",
+          "Tris-HCl",
+          "EDTA",
+          "NaCl",
+          "KCl",
+          "MgCl2·6H2O",
+          "CaCl2·2H2O",
+          "Glucose",
+          "Glycine",
+          "Boric acid",
+          "IPTG",
+          "Ampicillin",
+          "Kanamycin",
+          "Agarose"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "chem_hazard",
+      "arguments": {
+        "name": "琼脂糖"
+      },
+      "result": {
+        "ok": false,
+        "error": "自建化學品表裡沒有「琼脂糖」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+        "known_chemicals": [
+          "EtBr",
+          "DNA stain",
+          "Phenol",
+          "Chloroform",
+          "Trizol",
+          "GITC",
+          "b-ME",
+          "DTT",
+          "Acrylamide",
+          "TEMED",
+          "APS",
+          "SDS",
+          "NaOH",
+          "HCl",
+          "Acetic acid",
+          "Formaldehyde",
+          "DEPC",
+          "Methanol",
+          "Ethanol",
+          "Isopropanol",
+          "DMSO",
+          "Sodium azide",
+          "Bleach",
+          "Liquid nitrogen",
+          "Tris",
+          "Tris-HCl",
+          "EDTA",
+          "NaCl",
+          "KCl",
+          "MgCl2·6H2O",
+          "CaCl2·2H2O",
+          "Glucose",
+          "Glycine",
+          "Boric acid",
+          "IPTG",
+          "Ampicillin",
+          "Kanamycin",
+          "Agarose"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "search_rules",
+      "arguments": {
+        "query": "化學品濺潑 防護具",
+        "top_k": 2
+      },
+      "result": {
+        "ok": true,
+        "query": "化學品濺潑 防護具",
+        "mode": "vector",
+        "hits": [
+          {
+            "doc_id": "doc_013",
+            "title": "實驗室守則（十八）～（二二）：防護具、警鈴、夜間實驗與化學品濺潑",
+            "score": 0.7808
+          },
+          {
+            "doc_id": "doc_033",
+            "title": "防護設備之設置、維持與使用",
+            "score": 0.77
+          }
+        ],
+        "key_numbers": []
+      }
+    },
+    {
+      "step": 3,
+      "source": "executor",
+      "tool": "search_rules",
+      "arguments": {
+        "query": "有機溶劑 抽氣櫃",
+        "top_k": 2
+      },
+      "result": {
+        "ok": true,
+        "query": "有機溶劑 抽氣櫃",
+        "mode": "vector",
+        "hits": [
+          {
+            "doc_id": "doc_014",
+            "title": "有機溶劑工作守則",
+            "score": 0.7892
+          },
+          {
+            "doc_id": "doc_017",
+            "title": "高壓氣體的貯存與毒性高壓氣體使用",
+            "score": 0.6841
+          }
+        ],
+        "key_numbers": []
+      }
+    },
+    {
+      "step": null,
+      "source": "審稿第 1 輪",
+      "tool": "chem_hazard",
+      "arguments": {
+        "chemical": "醋酸鉀"
+      },
+      "result": {
+        "ok": false,
+        "error": "請求被拒絕：chem_hazard 參數不符：缺少 ['name']、多出 ['chemical']。",
+        "rejected": true
+      }
+    }
+  ],
+  "drafts": [
+    "# 📋 質體小量萃取與 1% Agarose 電泳｜實驗當日準備單\n> 從 6 管菌液萃取質體，並以 1% agarose 膠檢測。  \n**本單假設**：每管菌液最終質體回收體積 50 µL；1× TAE 緩衝液需求 500 mL 用於電泳；使用標準商業質體萃取 Kit，緩衝液已預配。\n\n## ① 試劑與配方\n| 試劑／溶液 | 怎麼配 | 用量 |\n|---|---|---|\n| 1× TAE 緩衝液 | 取 10 mL 50× TAE stock + 490 mL 去離子水 → 500 mL | 500 mL |\n| 1% Agarose 膠 (TAE 緩衝液) | 秤 5 g Agarose，加入約 400 mL 1× TAE 緩衝液溶解，最後定量至 500 mL | 5 g + 500 mL |\n| P1、P2、P3 緩衝液（質體萃取 Kit） | 依 Kit 說明書配製 | 依 kit 說明書 |\n| DNA Ladder、Loading dye、TAE 1X（電泳用） | 依說明書或現場確認 | 依 kit 說明書 |\n| 1% Agarose（琼脂糖） | 依說明書或現場確認 | 依 kit 說明書 |\n\n## ② 時間表\n| 時段 | 步驟 | 備註 |\n|---|---|---|\n| 0:00 | 收集 6 管菌液，離心 4,000 × g 5 分鐘，去除上清 |  |\n| +5 分 | 加入 P1 懸浮緩衝液，輕輕混勻 30 秒 |  |\n| +5.5 分 | 加入 P2 裂解緩衝液，輕翻 4–6 次（≤5 分鐘） |  |\n| +10 分 | 加入 P3 中和緩衝液，輕翻 4–6 次，室溫 5 分鐘 | 可暫停 5 分（4°C 保存） |\n| +15 分 | 離心 12,000 × g 10 分鐘，收集上清作為質體 DNA |  |\n| +25 分 | 配製 1% agarose 膠：秤 5 g Agarose，加入 1× TAE 緩衝液加熱溶解 | 加熱階段可同時準備電泳槽 |\n| +35 分 | 冷卻至約 50 °C，加入 loading dye，倒入凝膠模具，插入梳子 |  |\n| +55 分 | 凝膠固化 20 分鐘 | 可暫停至次日使用（4°C 保存） |\n| +75 分 | 加樣：將質體樣品與 DNA Ladder 加 loading dye，加入凝膠槽 1× TAE 緩衝液覆蓋 |  |\n| +80 分 | 電泳 80 V 45 分鐘 |  |\n| +125 分 | 染色（若使用含染料的凝膠則省略），UV 成像觀察 |  |\n\n## ③ 安全注意\n- **氫氧化鈉 (NaOH)**  \n  - **危害**：強鹼，造成嚴重皮膚灼傷與眼睛損傷；溶解時大量放熱。  \n  - **防護具**：手套、護目鏡、實驗衣。  \n  - **操作注意**：慢慢加入水中（不要倒水進鹼），使用耐熱容器。  \n  - **守則引用**：[doc_013]、[doc_033]\n\n- **十二烷基硫酸鈉 (SDS)**  \n  - **危害**：粉末刺激呼吸道，造成眼睛嚴重損傷；粉塵可燃。  \n  - **防護具**：手套、口罩、護目鏡。  \n  - **操作注意**：在通風處輕輕秤取，避免揚起粉塵。  \n  - **守則引用**：[doc_013]、[doc_033]\n\n> 其他化學品（醋酸鉀、TAE、琼脂糖）因自建化學品表未收錄，請以原廠 SDS 為準，勿自行推測危害資訊。\n\n## ④ 廢液與廢棄物處理\n- **氫氧化鈉**：收集於「無機鹼性廢液」容器，或依規定中和後處理。  \n  - **守則引用**：[doc_013]\n- **十二烷基硫酸鈉**：稀釋後依實驗室規定收集於相應廢液容器。  \n  - **守則引用**：[doc_013]\n\n> 其他化學品的廢棄處理請參照原廠 SDS 與環安中心規定。\n\n## ⑤ 出發前檢查清單\n- [ ] 6 管菌液已備妥且標示清楚。  \n- [ ] 微量離心機、離心管、電泳槽、電源、凝膠成型槽與梳子完整。  \n- [ ] 1× TAE 緩衝液與 1% agarose 膠的配方材料已稱量、備好。  \n- [ ] NaOH、SDS 及其他化學品的防護具（手套、護目鏡、實驗衣、口罩）已備齊。  \n- [ ] 廢液收集容器與標示已就位。  \n- [ ] UV 成像系統與電泳電源已預熱並測試正常。  \n- [ ] 緊急淋浴、眼睛沖洗站功能正常，緊急聯絡人電話已張貼。  \n\n## ⚠️ 待確認\n- 每管菌液的體積是多少？  \n- 是否需要對質體進行酶切或其他後續處理？  \n- 電泳是否需要使用特定的染色劑（如 SYBR Safe）？\n\n本單依實驗室守則（104 年版）與自建化學品表整理，實際以環安中心規定與原廠 SDS 為準。算對了再動手，pipette 不會幫你按 undo。🧪",
+    "# 📋 質體小量萃取與 1% Agarose 電泳｜實驗當日準備單\n> 從 6 管菌液萃取質體，並以 1% agarose 膠檢測。  \n**本單假設**：每管菌液最終質體回收體積 50 µL；1× TAE 緩衝液需求 500 mL 用於電泳；使用標準商業質體萃取 Kit，緩衝液已預配。\n\n## ① 試劑與配方\n| 試劑／溶液 | 怎麼配 | 用量 |\n|---|---|---|\n| 1× TAE 緩衝液 | 取 10 mL 50× TAE stock + 490 mL 去離子水 → 500 mL | 500 mL |\n| 1% Agarose 膠 (TAE 緩衝液) | 秤 5 g Agarose，加入約 400 mL 1× TAE 緩衝液溶解，最後定量至 500 mL | 5 g + 500 mL |\n| P1、P2、P3 緩衝液（質體萃取 Kit） | 依 Kit 說明書配製 | 依 kit 說明書 |\n| DNA Ladder、Loading dye、TAE 1×（電泳用） | 依說明書或現場確認 | 依說明書 |\n| NaOH、SDS | 依原廠 SDS 使用 | 依原廠 SDS |\n| 醋酸鉀、TAE 緩衝液、琼脂糖 | 請以原廠 SDS 為準確認危害與防護 | 依原廠 SDS |\n\n## ② 時間表\n| 時段 | 步驟 | 備註 |\n|---|---|---|\n| 0:00 | 收集 6 管菌液，離心 4,000 × g 5 分鐘，去除上清 | |\n| +5 分 | 加入 P1 懸浮緩衝液，輕輕混勻 30 秒 | |\n| +5.5 分 | 加入 P2 裂解緩衝液，輕翻 4–6 次（≤5 分鐘） | |\n| +10 分 | 加入 P3 中和緩衝液，輕翻 4–6 次，室溫 5 分鐘 | 可暫停 5 分（4°C 保存） |\n| +15 分 | 離心 12,000 × g 10 分鐘，收集上清作為質體 DNA | |\n| +25 分 | 配製 1% agarose 膠：秤 5 g Agarose，加入 1× TAE 緩衝液加熱溶解 | 加熱階段可同時準備電泳槽 |\n| +35 分 | 冷卻至約 50 °C，倒入凝膠模具，插入梳子 | |\n| +55 分 | 凝膠固化 20 分鐘 | 可暫停至次日使用（4°C 保存） |\n| +75 分 | 放入電泳槽，加入 1× TAE 緩衝液覆蓋凝膠 | |\n| +80 分 | 加樣：將質體樣品與 DNA Ladder 加 loading dye，於凝膠槽中上樣 | |\n| +85 分 | 電泳 80 V 45 分鐘 | |\n| +130 分 | 染色（若使用含染料的凝膠則省略），UV 成像觀察 | |\n\n## ③ 安全注意\n- **氫氧化鈉 (NaOH)**  \n  - **危害**：強鹼，造成嚴重皮膚灼傷與眼睛損傷；溶解時大量放熱。  \n  - **防護具**：手套、護目鏡、實驗衣。  \n  - **操作注意**：慢慢加入水中（不要倒水進鹼），使用耐熱容器。  \n  - **守則引用**：[doc_013]、[doc_033]\n\n- **十二烷基硫酸鈉 (SDS)**  \n  - **危害**：粉末刺激呼吸道，造成眼睛嚴重損傷；粉塵可燃。  \n  - **防護具**：手套、口罩、護目鏡。  \n  - **操作注意**：在通風處輕輕秤取，避免揚起粉塵。  \n  - **守則引用**：[doc_013]、[doc_033]\n\n- **醋酸鉀、TAE 緩衝液、琼脂糖**  \n  - 目前自建化學品表未收錄，請以原廠 SDS 為準取得危害資訊、個人防護具與操作注意。  \n\n## ④ 廢液與廢棄物處理\n- **氫氧化鈉**：收集於「無機鹼性廢液」容器，或依規定中和後處理。  \n  - **守則引用**：[doc_013]\n\n- **十二烷基硫酸鈉**：稀釋後依實驗室規定收集於相應廢液容器。  \n  - **守則引用**：[doc_013]\n\n- **醋酸鉀、TAE 緩衝液、琼脂糖**：請參照原廠 SDS 與環安中心規定處理。  \n\n## ⑤ 出發前檢查清單\n- [ ] 6 管菌液已備妥且標示清楚。  \n- [ ] 微量離心機、離心管、電泳槽、電源、凝膠成型槽與梳子完整。  \n- [ ] 1× TAE 緩衝液與 1% agarose 膠的配方材料已稱量、備好。  \n- [ ] NaOH、SDS 及其他化學品的防護具（手套、護目鏡、實驗衣、口罩）已備齊。  \n- [ ] 廢液收集容器與標示已就位。  \n- [ ] UV 成像系統與電泳電源已預熱並測試正常。  \n- [ ] 緊急淋浴、眼睛沖洗站功能正常，緊急聯絡人電話已張貼。  \n\n## ⚠️ 待確認\n- 每管菌液的體積是多少？  \n- 是否需要對質體進行酶切或其他後續處理？  \n- 電泳是否需要使用特定的染色劑（如 SYBR Safe）？\n\n本單依實驗室守則（104 年版）與自建化學品表整理，實際以環安中心規定與原廠 SDS 為準。算對了再動手，pipette 不會幫你按 undo。🧪"
+  ],
+  "reviews": [
+    {
+      "round": 1,
+      "python": {
+        "must": [],
+        "info": [
+          "chem_hazard 失敗：自建化學品表裡沒有「醋酸鉀」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+          "chem_hazard 失敗：自建化學品表裡沒有「TAE」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+          "chem_hazard 失敗：自建化學品表裡沒有「琼脂糖」；請以原廠 SDS 為準，不要讓 AI 猜危害。"
+        ],
+        "auto_requests": []
+      },
+      "llm": {
+        "pass": false,
+        "issues": [
+          {
+            "severity": "must",
+            "detail": "不要在 1% agarose 膠溶液中加入 loading dye。loading dye 應在凝膠固化後、上樣前加入 DNA 樣品中。請刪除「冷卻至約 50 °C，加入 loading dye」的步驟。"
+          },
+          {
+            "severity": "must",
+            "detail": "缺少醋酸鉀、TAE 緩衝液、琼脂糖的化學危害資訊。請查閱原廠 SDS，補充其危害、個人防護具與廢棄處理方式。"
+          },
+          {
+            "severity": "should",
+            "detail": "時間表中未說明凝膠固化後需將凝膠放入電泳槽、加入 1× TAE 緩衝液再上樣，建議在「+55 分」之後加入「放入電泳槽、加緩衝液」的步驟，並適度調整後續時間。"
+          },
+          {
+            "severity": "should",
+            "detail": "安全注意章節只列出 NaOH 與 SDS，建議在同一段落補充 P2 中的 NaOH 與 SDS 兩者的危害說明，避免使用者忽略其中任一成分。"
+          }
+        ]
+      },
+      "llm_raw": "{\n  \"pass\": false,\n  \"issues\": [\n    {\n      \"severity\": \"must\",\n      \"detail\": \"不要在 1% agarose 膠溶液中加入 loading dye。loading dye 應在凝膠固化後、上樣前加入 DNA 樣品中。請刪除「冷卻至約 50 °C，加入 loading dye」的步驟。\"\n    },\n    {\n      \"severity\": \"must\",\n      \"detail\": \"缺少醋酸鉀、TAE 緩衝液、琼脂糖的化學危害資訊。請查閱原廠 SDS，補充其危害、個人防護具與廢棄處理方式。\"\n    },\n    {\n      \"severity\": \"should\",\n      \"detail\": \"時間表中未說明凝膠固化後需將凝膠放入電泳槽、加入 1× TAE 緩衝液再上樣，建議在「+55 分」之後加入「放入電泳槽、加緩衝液」的步驟，並適度調整後續時間。\"\n    },\n    {\n      \"severity\": \"should\",\n      \"detail\": \"安全注意章節只列出 NaOH 與 SDS，建議在同一段落補充 P2 中的 NaOH 與 SDS 兩者的危害說明，避免使用者忽略其中任一成分。\"\n    }\n  ],\n  \"tool_requests\": [\n    {\n      \"tool\": \"chem_hazard\",\n      \"arguments\": {\n        \"chemical\": \"醋酸鉀\"\n      }\n    },\n    {\n      \"tool\": \"chem_hazard\",\n      \"arguments\": {\n        \"chemical\": \"TAE\"\n      }\n    },\n    {\n      \"tool\": \"chem_hazard\",\n      \"arguments\": {\n        \"chemical\": \"琼脂糖\"\n      }\n    }\n  ]\n}",
+      "new_calls": 1,
+      "passed": false,
+      "must": [
+        "不要在 1% agarose 膠溶液中加入 loading dye。loading dye 應在凝膠固化後、上樣前加入 DNA 樣品中。請刪除「冷卻至約 50 °C，加入 loading dye」的步驟。",
+        "缺少醋酸鉀、TAE 緩衝液、琼脂糖的化學危害資訊。請查閱原廠 SDS，補充其危害、個人防護具與廢棄處理方式。"
+      ]
+    },
+    {
+      "round": 2,
+      "python": {
+        "must": [],
+        "info": [
+          "chem_hazard 失敗：自建化學品表裡沒有「醋酸鉀」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+          "chem_hazard 失敗：自建化學品表裡沒有「TAE」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+          "chem_hazard 失敗：自建化學品表裡沒有「琼脂糖」；請以原廠 SDS 為準，不要讓 AI 猜危害。",
+          "chem_hazard 失敗：請求被拒絕：chem_hazard 參數不符：缺少 ['name']、多出 ['chemical']。"
+        ],
+        "auto_requests": []
+      },
+      "llm": null,
+      "llm_raw": "",
+      "new_calls": 0,
+      "passed": true,
+      "must": []
+    }
+  ],
+  "final": "# 📋 質體小量萃取與 1% Agarose 電泳｜實驗當日準備單\n> 從 6 管菌液萃取質體，並以 1% agarose 膠檢測。  \n**本單假設**：每管菌液最終質體回收體積 50 µL；1× TAE 緩衝液需求 500 mL 用於電泳；使用標準商業質體萃取 Kit，緩衝液已預配。\n\n## ① 試劑與配方\n| 試劑／溶液 | 怎麼配 | 用量 |\n|---|---|---|\n| 1× TAE 緩衝液 | 取 10 mL 50× TAE stock + 490 mL 去離子水 → 500 mL | 500 mL |\n| 1% Agarose 膠 (TAE 緩衝液) | 秤 5 g Agarose，加入約 400 mL 1× TAE 緩衝液溶解，最後定量至 500 mL | 5 g + 500 mL |\n| P1、P2、P3 緩衝液（質體萃取 Kit） | 依 Kit 說明書配製 | 依 kit 說明書 |\n| DNA Ladder、Loading dye、TAE 1×（電泳用） | 依說明書或現場確認 | 依說明書 |\n| NaOH、SDS | 依原廠 SDS 使用 | 依原廠 SDS |\n| 醋酸鉀、TAE 緩衝液、琼脂糖 | 請以原廠 SDS 為準確認危害與防護 | 依原廠 SDS |\n\n## ② 時間表\n| 時段 | 步驟 | 備註 |\n|---|---|---|\n| 0:00 | 收集 6 管菌液，離心 4,000 × g 5 分鐘，去除上清 | |\n| +5 分 | 加入 P1 懸浮緩衝液，輕輕混勻 30 秒 | |\n| +5.5 分 | 加入 P2 裂解緩衝液，輕翻 4–6 次（≤5 分鐘） | |\n| +10 分 | 加入 P3 中和緩衝液，輕翻 4–6 次，室溫 5 分鐘 | 可暫停 5 分（4°C 保存） |\n| +15 分 | 離心 12,000 × g 10 分鐘，收集上清作為質體 DNA | |\n| +25 分 | 配製 1% agarose 膠：秤 5 g Agarose，加入 1× TAE 緩衝液加熱溶解 | 加熱階段可同時準備電泳槽 |\n| +35 分 | 冷卻至約 50 °C，倒入凝膠模具，插入梳子 | |\n| +55 分 | 凝膠固化 20 分鐘 | 可暫停至次日使用（4°C 保存） |\n| +75 分 | 放入電泳槽，加入 1× TAE 緩衝液覆蓋凝膠 | |\n| +80 分 | 加樣：將質體樣品與 DNA Ladder 加 loading dye，於凝膠槽中上樣 | |\n| +85 分 | 電泳 80 V 45 分鐘 | |\n| +130 分 | 染色（若使用含染料的凝膠則省略），UV 成像觀察 | |\n\n## ③ 安全注意\n- **氫氧化鈉 (NaOH)**  \n  - **危害**：強鹼，造成嚴重皮膚灼傷與眼睛損傷；溶解時大量放熱。  \n  - **防護具**：手套、護目鏡、實驗衣。  \n  - **操作注意**：慢慢加入水中（不要倒水進鹼），使用耐熱容器。  \n  - **守則引用**：[doc_013]、[doc_033]\n\n- **十二烷基硫酸鈉 (SDS)**  \n  - **危害**：粉末刺激呼吸道，造成眼睛嚴重損傷；粉塵可燃。  \n  - **防護具**：手套、口罩、護目鏡。  \n  - **操作注意**：在通風處輕輕秤取，避免揚起粉塵。  \n  - **守則引用**：[doc_013]、[doc_033]\n\n- **醋酸鉀、TAE 緩衝液、琼脂糖**  \n  - 目前自建化學品表未收錄，請以原廠 SDS 為準取得危害資訊、個人防護具與操作注意。  \n\n## ④ 廢液與廢棄物處理\n- **氫氧化鈉**：收集於「無機鹼性廢液」容器，或依規定中和後處理。  \n  - **守則引用**：[doc_013]\n\n- **十二烷基硫酸鈉**：稀釋後依實驗室規定收集於相應廢液容器。  \n  - **守則引用**：[doc_013]\n\n- **醋酸鉀、TAE 緩衝液、琼脂糖**：請參照原廠 SDS 與環安中心規定處理。  \n\n## ⑤ 出發前檢查清單\n- [ ] 6 管菌液已備妥且標示清楚。  \n- [ ] 微量離心機、離心管、電泳槽、電源、凝膠成型槽與梳子完整。  \n- [ ] 1× TAE 緩衝液與 1% agarose 膠的配方材料已稱量、備好。  \n- [ ] NaOH、SDS 及其他化學品的防護具（手套、護目鏡、實驗衣、口罩）已備齊。  \n- [ ] 廢液收集容器與標示已就位。  \n- [ ] UV 成像系統與電泳電源已預熱並測試正常。  \n- [ ] 緊急淋浴、眼睛沖洗站功能正常，緊急聯絡人電話已張貼。  \n\n## ⚠️ 待確認\n- 每管菌液的體積是多少？  \n- 是否需要對質體進行酶切或其他後續處理？  \n- 電泳是否需要使用特定的染色劑（如 SYBR Safe）？\n\n本單依實驗室守則（104 年版）與自建化學品表整理，實際以環安中心規定與原廠 SDS 為準。算對了再動手，pipette 不會幫你按 undo。🧪",
+  "remaining_issues": [],
+  "llm_calls": 5,
+  "status": "完成：工具 10 次、模型 5 次、審稿 2 輪、修改 1 次。",
+  "error": "",
+  "seconds": 110.1,
+  "model": "groq:openai/gpt-oss-120b"
+}
