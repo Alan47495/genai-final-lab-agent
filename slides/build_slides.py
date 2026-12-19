@@ -257,9 +257,18 @@ S(f"""<section><h3>生成式 AI 協助說明（註二）</h3>
 
 # 15 Colab --------------------------------------------------------------
 S(f"""<section><h3>Colab 實作與執行截圖</h3>
-<p>📓 Colab：<a href="{LINKS['colab']}">{LINKS['colab']}</a>　　💻 GitHub：<a href="{LINKS['github']}">{LINKS['github']}</a></p>
-<div class="cols">{img("colab_tests.png", "Colab：自動測試全部通過", 400)}{img("colab_gradio.png", "Colab：Gradio 公開網址與執行畫面", 400)}</div>
-<p class="small">助教執行方式：Colab 左側 🔑 新增名為 <code>Groq</code> 的密鑰 → 執行階段 → 全部執行；程式碼與向量庫都會自動從 GitHub 下載。</p>
+<div class="colab">
+<div>
+<div class="card linkcard"><b>📓 Colab 筆記本</b><a href="{LINKS['colab']}">{LINKS['colab']}</a>
+<b>💻 GitHub 程式碼</b><a href="{LINKS['github']}">{LINKS['github']}</a></div>
+<div class="card"><b>助教執行方式</b><ol>
+<li>Colab 左側 🔑 新增名為 <code>Groq</code> 的密鑰</li>
+<li>「執行階段」→「全部執行」</li>
+<li>程式碼與 HW7 向量庫會自動從 GitHub 下載</li>
+<li>第 3 節跑自動測試（不花 API 額度）；第 8 節產生 Gradio 公開網址</li></ol></div>
+</div>
+<div class="shots">{img("colab_tests.png", "第 3 節：自動測試全部通過")}{img("colab_gradio.png", "第 8 節：Gradio 公開網址（4 個分頁）")}</div>
+</div>
 </section>""")
 
 CSS = """
@@ -280,6 +289,13 @@ h3 { font-size: 30px; margin: 0 0 18px; padding-bottom: 6px; border-bottom: 4px 
 .cover .who { font-size: 20px; margin-top: 30px }
 .mascot { position: absolute; right: 70px; bottom: 40px; height: 360px }
 a { color: #2A9D8F; word-break: break-all }
+.colab { display: grid; grid-template-columns: 400px 1fr; gap: 28px; align-items: start }
+.colab .card { margin-bottom: 18px; font-size: 16px }
+.linkcard b { display: block; margin-top: 6px }
+.linkcard a { display: block; font-size: 13.5px; word-break: break-all; margin: 2px 0 8px }
+.colab ol { margin: 8px 0 0 20px; padding: 0; line-height: 1.7 }
+.shots figure { margin: 0 0 18px }
+.shots img { width: 100%; max-height: none }
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: start }
 .three { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px }
 .three-text { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; font-size: 15.5px }
