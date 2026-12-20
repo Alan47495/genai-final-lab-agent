@@ -272,11 +272,6 @@ S(f"""<section><h3>Colab 實作與執行截圖</h3>
 <div>
 <div class="card linkcard"><b>📓 Colab 筆記本</b><a href="{LINKS['colab']}">{LINKS['colab']}</a>
 <b>💻 GitHub 程式碼</b><a href="{LINKS['github']}">{LINKS['github']}</a></div>
-<div class="card"><b>助教執行方式</b><ol>
-<li>Colab 左側 🔑 新增名為 <code>Groq</code> 的密鑰</li>
-<li>「執行階段」→「全部執行」</li>
-<li>程式碼與 HW7 向量庫會自動從 GitHub 下載</li>
-<li>第 3 節跑自動測試（不花 API 額度）；第 8 節產生 Gradio 公開網址</li></ol></div>
 </div>
 <div class="shots">{img("colab_tests.png", "第 3 節：自動測試全部通過")}{img("colab_gradio.png", "第 8 節：Gradio 公開網址（4 個分頁）")}</div>
 </div>
