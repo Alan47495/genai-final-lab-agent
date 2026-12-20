@@ -4,8 +4,8 @@
 
 輸入「明天要做什麼實驗」，Agent 會自己拆步驟（**Planning**）、呼叫 Python 工具算配方（**Tool Use**）、到實驗室《安全衛生工作守則》裡查注意事項（**RAG**），再由「審稿學姊」檢查數字與引用（**Reflection**），輸出一張「實驗當日準備單」。實驗失敗時，同一個學長也能幫忙除錯。
 
-- 🎬 Demo 影片：（YouTube 連結）
-- 📓 Colab：`Final_LabAgent.ipynb`（Open in Colab 連結）
+- 🎬 Demo 影片：https://youtu.be/VXKqXd7xLYE
+- 📓 Colab：[Final_LabAgent.ipynb](https://colab.research.google.com/drive/1K8bVxi3ihlxADEdgAIRt-EeO8MKkyWHd?usp=sharing)
 
 ## 架構
 
